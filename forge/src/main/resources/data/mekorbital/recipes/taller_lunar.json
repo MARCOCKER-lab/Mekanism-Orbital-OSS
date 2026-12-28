@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:modulo"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:banco"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:revision"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:percha"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:taller_lunar",
+    "count": 1
+  }
+}

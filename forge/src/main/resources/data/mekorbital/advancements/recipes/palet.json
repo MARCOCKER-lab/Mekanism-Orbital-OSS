@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "material": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekorbital:cuna"
+            ]
+          }
+        ]
+      }
+    },
+    "known": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "mekorbital:palet"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "material",
+      "known"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mekorbital:palet"
+    ]
+  }
+}

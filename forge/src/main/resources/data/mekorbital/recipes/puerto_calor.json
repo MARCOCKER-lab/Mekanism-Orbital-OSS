@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:revestimiento"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_thermodynamic_conductor"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:puerto_calor",
+    "count": 1
+  }
+}

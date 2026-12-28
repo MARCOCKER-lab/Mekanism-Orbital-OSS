@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:garaje",
+  "display": {
+    "icon": {
+      "item": "mekorbital:excavadora"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.mina"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.mina.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/bandera",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/bandera",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/bandera",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/bandera",
+      "y": 270
+    }
+  }
+}

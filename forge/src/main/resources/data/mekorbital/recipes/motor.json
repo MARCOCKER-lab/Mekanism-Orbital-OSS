@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:steel_casing"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:ingot_osmium"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:ingot_osmium"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:advanced_control_circuit"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:motor",
+    "count": 1
+  }
+}

@@ -1,0 +1,47 @@
+name: Compilar y probar Orbital
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: forge-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  forge:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+          cache-dependency-path: |
+            forge/*.gradle
+            forge/gradle/wrapper/gradle-wrapper.properties
+            nube/dependencias.sha256
+      - name: Compilar y ejecutar GameTest
+        run: bash nube/verificar.sh
+      - uses: actions/upload-artifact@v6
+        with:
+          name: Orbital-${{ github.sha }}
+          path: |
+            forge/build/libs/Mekanism-Orbital-*.jar
+            forge/build/libs/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v6
+        if: failure()
+        with:
+          name: diagnostico-${{ github.run_id }}
+          path: forge/build/orbital.log
+          retention-days: 7

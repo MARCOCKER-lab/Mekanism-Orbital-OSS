@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_wool"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_wool"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_wool"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:string"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:string"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:paracaidas",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:hdpe_sheet"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:hdpe_sheet"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_wool"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_wool"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:pantalon",
+    "count": 1
+  }
+}

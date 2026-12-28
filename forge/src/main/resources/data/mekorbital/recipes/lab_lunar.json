@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:modulo"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:analizador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ventana"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:escritorio"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:lab_lunar",
+    "count": 1
+  }
+}

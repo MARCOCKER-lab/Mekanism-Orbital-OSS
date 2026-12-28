@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:bus"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:antena"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:antena"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:elite_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:bateria_extra"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:repetidor",
+    "count": 1
+  }
+}

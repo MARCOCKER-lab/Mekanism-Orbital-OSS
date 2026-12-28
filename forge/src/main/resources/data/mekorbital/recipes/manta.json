@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:hdpe_sheet"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:hdpe_sheet"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_wool"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_wool"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:manta",
+    "count": 1
+  }
+}

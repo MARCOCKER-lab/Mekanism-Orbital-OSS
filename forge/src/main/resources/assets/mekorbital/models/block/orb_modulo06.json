@@ -1,0 +1,320 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "mekorbital:block/mat_armor",
+    "mat_satin": "mekorbital:block/mat_satin",
+    "mat_wire": "mekorbital:block/mat_wire",
+    "int_modulo06": "mekorbital:block/int_modulo06",
+    "mat_pale": "mekorbital:block/mat_pale"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#mat_satin",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#mat_satin",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0.21
+      ],
+      "to": [
+        16,
+        16,
+        15.79
+      ],
+      "faces": {
+        "north": {
+          "texture": "#mat_satin",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#mat_satin",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0.21,
+        0,
+        0
+      ],
+      "to": [
+        15.79,
+        16,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#mat_satin",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#mat_satin",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0.31,
+        4.45,
+        0.11
+      ],
+      "to": [
+        15.69,
+        11.56,
+        15.89
+      ],
+      "faces": {
+        "north": {
+          "texture": "#mat_wire",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#mat_wire",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0.51,
+        5.14,
+        0
+      ],
+      "to": [
+        15.49,
+        10.86,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#int_modulo06",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#int_modulo06",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "shade": false,
+      "forge_data": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    },
+    {
+      "from": [
+        4.24,
+        3.55,
+        0.07
+      ],
+      "to": [
+        11.76,
+        4.03,
+        15.93
+      ],
+      "faces": {
+        "north": {
+          "texture": "#mat_pale",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#mat_pale",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "shade": false,
+      "forge_data": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    },
+    {
+      "from": [
+        0.11,
+        4.45,
+        0.31
+      ],
+      "to": [
+        15.89,
+        11.56,
+        15.69
+      ],
+      "faces": {
+        "west": {
+          "texture": "#mat_wire",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#mat_wire",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        5.14,
+        0.51
+      ],
+      "to": [
+        16,
+        10.86,
+        15.49
+      ],
+      "faces": {
+        "west": {
+          "texture": "#int_modulo06",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#int_modulo06",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "shade": false,
+      "forge_data": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    },
+    {
+      "from": [
+        0.07,
+        3.55,
+        4.24
+      ],
+      "to": [
+        15.93,
+        4.03,
+        11.76
+      ],
+      "faces": {
+        "west": {
+          "texture": "#mat_pale",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#mat_pale",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "shade": false,
+      "forge_data": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  ]
+}

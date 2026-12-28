@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:tejido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:tejido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:hdpe_sheet"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:panel_blanco",
+    "count": 2
+  }
+}

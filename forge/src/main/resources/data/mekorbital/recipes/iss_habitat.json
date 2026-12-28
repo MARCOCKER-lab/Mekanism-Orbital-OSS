@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:casco"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:litera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:litera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:litera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:litera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:armario"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:armario"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ventana"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ventilador"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:iss_habitat",
+    "count": 1
+  }
+}

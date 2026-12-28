@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:rack"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:escaner"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:analizador",
+    "count": 1
+  }
+}

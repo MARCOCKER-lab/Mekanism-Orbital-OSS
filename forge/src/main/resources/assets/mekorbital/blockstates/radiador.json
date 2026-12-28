@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/radiador",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/radiador",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/radiador",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/radiador",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:substrate"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:nutrientes",
+    "count": 1
+  }
+}

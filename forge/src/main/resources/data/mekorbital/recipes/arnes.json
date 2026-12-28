@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:arnes",
+    "count": 1
+  }
+}

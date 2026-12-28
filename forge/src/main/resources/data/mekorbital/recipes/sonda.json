@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:ingot_osmium"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:advanced_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:sonda",
+    "count": 1
+  }
+}

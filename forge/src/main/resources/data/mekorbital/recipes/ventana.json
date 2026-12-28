@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:hdpe_sheet"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:ventana",
+    "count": 1
+  }
+}

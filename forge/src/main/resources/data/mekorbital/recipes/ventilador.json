@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:ventilador",
+    "count": 1
+  }
+}

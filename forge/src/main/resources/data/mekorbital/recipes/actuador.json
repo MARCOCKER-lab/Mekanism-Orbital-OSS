@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:piston"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:piston"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:advanced_control_circuit"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:actuador",
+    "count": 2
+  }
+}

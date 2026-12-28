@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/compactador",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mekorbital:block/compactador",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "mekorbital:block/compactador",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "mekorbital:block/compactador",
+      "y": 90
+    }
+  }
+}

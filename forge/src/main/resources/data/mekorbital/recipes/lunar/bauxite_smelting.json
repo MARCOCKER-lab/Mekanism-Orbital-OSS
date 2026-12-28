@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "mekorbital:lunar_bauxite"
+  },
+  "result": "mekorbital:aluminio",
+  "experience": 0.5,
+  "cookingtime": 200
+}

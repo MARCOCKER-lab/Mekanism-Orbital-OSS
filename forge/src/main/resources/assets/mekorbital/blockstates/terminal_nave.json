@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/terminal_nave",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/terminal_nave",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/terminal_nave",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/terminal_nave",
+      "y": 270
+    }
+  }
+}

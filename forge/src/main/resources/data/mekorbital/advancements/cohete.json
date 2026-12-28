@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:costura",
+  "display": {
+    "icon": {
+      "item": "mekorbital:motor"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.cohete"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.cohete.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

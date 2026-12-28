@@ -1,0 +1,84 @@
+{
+  "variants": {
+    "facing=north,lit=false": [
+      {
+        "model": "mekorbital:block/cultivo",
+        "y": 0
+      },
+      {
+        "model": "mekorbital:block/cultivo_b",
+        "y": 0
+      }
+    ],
+    "facing=north,lit=true": [
+      {
+        "model": "mekorbital:block/cultivo_lit",
+        "y": 0
+      },
+      {
+        "model": "mekorbital:block/cultivo_b_lit",
+        "y": 0
+      }
+    ],
+    "facing=east,lit=false": [
+      {
+        "model": "mekorbital:block/cultivo",
+        "y": 90
+      },
+      {
+        "model": "mekorbital:block/cultivo_b",
+        "y": 90
+      }
+    ],
+    "facing=east,lit=true": [
+      {
+        "model": "mekorbital:block/cultivo_lit",
+        "y": 90
+      },
+      {
+        "model": "mekorbital:block/cultivo_b_lit",
+        "y": 90
+      }
+    ],
+    "facing=south,lit=false": [
+      {
+        "model": "mekorbital:block/cultivo",
+        "y": 180
+      },
+      {
+        "model": "mekorbital:block/cultivo_b",
+        "y": 180
+      }
+    ],
+    "facing=south,lit=true": [
+      {
+        "model": "mekorbital:block/cultivo_lit",
+        "y": 180
+      },
+      {
+        "model": "mekorbital:block/cultivo_b_lit",
+        "y": 180
+      }
+    ],
+    "facing=west,lit=false": [
+      {
+        "model": "mekorbital:block/cultivo",
+        "y": 270
+      },
+      {
+        "model": "mekorbital:block/cultivo_b",
+        "y": 270
+      }
+    ],
+    "facing=west,lit=true": [
+      {
+        "model": "mekorbital:block/cultivo_lit",
+        "y": 270
+      },
+      {
+        "model": "mekorbital:block/cultivo_b_lit",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:tanque",
+  "display": {
+    "icon": {
+      "item": "mekorbital:ventana"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.orbita_lunar"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.orbita_lunar.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

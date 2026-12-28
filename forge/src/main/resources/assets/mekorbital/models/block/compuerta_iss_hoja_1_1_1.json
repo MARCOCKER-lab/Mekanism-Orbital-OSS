@@ -1,0 +1,78 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "mekorbital:block/mat_armor",
+    "compuerta_iss_hoja": "mekorbital:block/compuerta_iss_hoja",
+    "mat_dk": "mekorbital:block/mat_dk"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        5
+      ],
+      "to": [
+        2,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#compuerta_iss_hoja",
+          "uv": [
+            6,
+            4,
+            5.5,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#compuerta_iss_hoja",
+          "uv": [
+            5.5,
+            4,
+            6,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

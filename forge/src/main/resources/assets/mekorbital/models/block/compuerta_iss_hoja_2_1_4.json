@@ -1,0 +1,146 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "mekorbital:block/mat_armor",
+    "compuerta_iss_hoja": "mekorbital:block/compuerta_iss_hoja",
+    "mat_dk": "mekorbital:block/mat_dk"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        5
+      ],
+      "to": [
+        1,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#compuerta_iss_hoja",
+          "uv": [
+            6,
+            4,
+            5.75,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#compuerta_iss_hoja",
+          "uv": [
+            5.75,
+            4,
+            6,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        15,
+        0,
+        5
+      ],
+      "to": [
+        16,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#compuerta_iss_hoja",
+          "uv": [
+            6.25,
+            4,
+            6,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#compuerta_iss_hoja",
+          "uv": [
+            6,
+            4,
+            6.25,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

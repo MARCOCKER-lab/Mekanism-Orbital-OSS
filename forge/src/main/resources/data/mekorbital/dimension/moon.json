@@ -1,0 +1,7 @@
+{
+  "type": "mekorbital:moon",
+  "generator": {
+    "type": "mekorbital:moon",
+    "biome": "mekorbital:moon"
+  }
+}

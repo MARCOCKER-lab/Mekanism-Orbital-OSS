@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:caja"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:arnes"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:bateria"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanismgenerators:solar_panel"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanismgenerators:solar_panel"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:antena"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:bus",
+    "count": 1
+  }
+}

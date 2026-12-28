@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:base",
+  "display": {
+    "icon": {
+      "item": "mekorbital:garaje"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.garaje"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.garaje.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

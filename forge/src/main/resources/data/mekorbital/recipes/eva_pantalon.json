@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:pantalon"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:manta"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:manta"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:piston"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:piston"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:eva_pantalon",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:caja"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:controlador",
+    "count": 1
+  }
+}

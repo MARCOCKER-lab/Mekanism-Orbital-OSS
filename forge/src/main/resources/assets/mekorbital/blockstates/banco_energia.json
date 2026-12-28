@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/banco_energia",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mekorbital:block/banco_energia",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "mekorbital:block/banco_energia",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "mekorbital:block/banco_energia",
+      "y": 90
+    }
+  }
+}

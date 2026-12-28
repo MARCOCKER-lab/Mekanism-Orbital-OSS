@@ -1,0 +1,152 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "mekorbital:block/mat_armor",
+    "compuerta_iss_hoja": "mekorbital:block/compuerta_iss_hoja",
+    "mat_dk": "mekorbital:block/mat_dk",
+    "compuerta_iss_mando_2": "mekorbital:block/compuerta_iss_mando_2"
+  },
+  "elements": [
+    {
+      "from": [
+        9,
+        0,
+        5
+      ],
+      "to": [
+        16,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#compuerta_iss_hoja",
+          "uv": [
+            7.75,
+            4,
+            6,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#compuerta_iss_hoja",
+          "uv": [
+            6,
+            4,
+            7.75,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        0.4,
+        4.82
+      ],
+      "to": [
+        16,
+        10.2,
+        11.18
+      ],
+      "faces": {
+        "north": {
+          "texture": "#compuerta_iss_mando_2",
+          "uv": [
+            13,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#compuerta_iss_mando_2",
+          "uv": [
+            0,
+            0,
+            3,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#mat_dk",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "shade": false,
+      "forge_data": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  ]
+}

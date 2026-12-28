@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto_fluido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto_fluido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto_gas"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto_fe"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:controlador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:elite_fluid_tank"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:elite_fluid_tank"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:manta"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:manta"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:colector",
+    "count": 1
+  }
+}

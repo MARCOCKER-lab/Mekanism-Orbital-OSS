@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:casco"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:escritorio"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:escritorio"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:plato"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:plato"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:bateria"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:pantalla"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:rack"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:iss_radio",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "mekorbital:alumina"
+  },
+  "result": "mekorbital:aluminio",
+  "experience": 0,
+  "cookingtime": 200
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "chapa",
+    "machine": "rolling_mill",
+    "material": "acero",
+    "amount": 2,
+    "count": 1
+  },
+  {
+    "id": "separador",
+    "machine": "lathe",
+    "material": "osmio",
+    "amount": 1,
+    "count": 2
+  },
+  {
+    "id": "revestimiento",
+    "machine": "stamper",
+    "material": "chapa",
+    "amount": 2,
+    "count": 1,
+    "mold": "mekanism:steel_casing"
+  }
+]

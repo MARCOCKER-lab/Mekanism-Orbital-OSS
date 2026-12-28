@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:casco_cabina"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:advanced_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:eva_casco",
+    "count": 1
+  }
+}

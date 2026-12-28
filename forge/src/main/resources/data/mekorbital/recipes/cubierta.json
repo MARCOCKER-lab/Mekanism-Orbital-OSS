@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:tejido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:tejido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:quartz"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:manta"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:cubierta",
+    "count": 1
+  }
+}

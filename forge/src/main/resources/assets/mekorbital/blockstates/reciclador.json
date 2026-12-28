@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/reciclador",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mekorbital:block/reciclador",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "mekorbital:block/reciclador",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "mekorbital:block/reciclador",
+      "y": 90
+    }
+  }
+}

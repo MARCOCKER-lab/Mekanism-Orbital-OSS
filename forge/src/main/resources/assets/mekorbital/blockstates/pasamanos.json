@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/pasamanos",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/pasamanos",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/pasamanos",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/pasamanos",
+      "y": 270
+    }
+  }
+}

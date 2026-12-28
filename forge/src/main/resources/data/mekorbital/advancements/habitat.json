@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:radio",
+  "display": {
+    "icon": {
+      "item": "mekorbital:iss_habitat"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.habitat"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.habitat.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

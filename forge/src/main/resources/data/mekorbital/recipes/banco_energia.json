@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:banco_12"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:caja"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:arnes"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:banco_energia",
+    "count": 1
+  }
+}

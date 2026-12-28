@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/puerto_fe",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mekorbital:block/puerto_fe",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "mekorbital:block/puerto_fe",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "mekorbital:block/puerto_fe",
+      "y": 90
+    }
+  }
+}

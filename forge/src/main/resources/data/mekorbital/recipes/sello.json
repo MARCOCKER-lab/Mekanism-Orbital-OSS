@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:hdpe_sheet"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:sello",
+    "count": 4
+  }
+}

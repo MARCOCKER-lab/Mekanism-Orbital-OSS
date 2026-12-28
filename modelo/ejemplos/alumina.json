@@ -1,0 +1,22 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 120,
+  "itemInput": {
+    "amount": 4,
+    "ingredient": {
+      "item": "minecraft:clay_ball"
+    }
+  },
+  "gasInput": {
+    "amount": 100,
+    "gas": "mekanism:hydrogen"
+  },
+  "fluidInput": {
+    "amount": 100,
+    "tag": "minecraft:water"
+  },
+  "itemOutput": {
+    "count": 2,
+    "item": "mekorbital:alumina"
+  }
+}

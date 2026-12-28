@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/estante",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/estante",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/estante",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/estante",
+      "y": 270
+    }
+  }
+}

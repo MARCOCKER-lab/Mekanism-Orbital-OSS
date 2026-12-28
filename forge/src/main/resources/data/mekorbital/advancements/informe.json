@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:huellas",
+  "display": {
+    "icon": {
+      "item": "mekorbital:sonda"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.informe"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.informe.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

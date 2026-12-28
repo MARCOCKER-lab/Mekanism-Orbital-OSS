@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:cabezal"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:cabezal"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:cuna"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:controlador"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:grua",
+    "count": 1
+  }
+}

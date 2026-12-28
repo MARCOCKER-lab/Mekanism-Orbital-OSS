@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:caja"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:arnes"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:arnes"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:revision",
+    "count": 1
+  }
+}

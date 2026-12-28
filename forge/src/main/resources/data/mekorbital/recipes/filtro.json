@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:substrate"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:substrate"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:enriched_carbon"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:filtro",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AIP",
+    "HHH"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:nbt",
+      "item": "mekanism:ingot_steel"
+    },
+    "I": {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_infused"
+    },
+    "P": {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    },
+    "H": {
+      "type": "forge:nbt",
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "item": "mekorbital:ancla_eva",
+    "count": 1
+  }
+}

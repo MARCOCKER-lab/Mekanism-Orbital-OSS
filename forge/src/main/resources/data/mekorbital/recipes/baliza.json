@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:redstone_lamp"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_control_circuit"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:baliza",
+    "count": 1
+  }
+}

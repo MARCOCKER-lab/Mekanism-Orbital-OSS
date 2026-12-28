@@ -1,0 +1,17 @@
+{
+  "item.mekorbital.kit_retorno": ["Kit de retorno de Super Heavy", "Super Heavy Return Kit"],
+  "item.mekorbital.preforma_lunar": ["Preforma de vidrio lunar", "Lunar Glass Blank"],
+  "item.mekorbital.lente_orbital": ["Lente de microgravedad", "Microgravity Lens"],
+  "mekorbital.tip.kit_retorno.source": ["Banco de integración con bastidor", "Integration workbench with frame"],
+  "mekorbital.tip.kit_retorno.cost": ["Requiere Torre Mk2 y vuelo lunar tripulado", "Requires a Mk2 tower and a crewed Moon flight"],
+  "mekorbital.tip.kit_retorno.use": ["Instalalo en Obra → Torre Mk2", "Install under Build → Mk2 tower"],
+  "mekorbital.tip.preforma_lunar.source": ["Taller lunar, radiador y 4 vidrios de impacto", "Lunar workshop, radiator and 4 impact glass"],
+  "mekorbital.tip.preforma_lunar.cost": ["40 kFE a la sombra o 120 kFE al sol", "40 kFE in shade or 120 kFE in sunlight"],
+  "mekorbital.tip.preforma_lunar.use": ["Llevala al laboratorio de la ISS", "Take to the ISS laboratory"],
+  "mekorbital.tip.lente_orbital.source": ["Laboratorio de la ISS", "ISS laboratory"],
+  "mekorbital.tip.lente_orbital.cost": ["1 preforma de vidrio lunar y 60 kFE", "1 lunar glass blank and 60 kFE"],
+  "mekorbital.tip.lente_orbital.use": ["Alineala con L-01 para afinar el mapa térmico", "Align with L-01 to improve the thermal map"],
+  "mekorbital.device.obstacle": ["Despejá %s", "Clear the obstruction at %s"],
+  "mekorbital.device.reserved": ["Acceso reservado al equipo propietario", "Only the owner's team has access"],
+  "mekorbital.device.unlinked": ["Puerto sin conectar", "Port not connected"]
+}

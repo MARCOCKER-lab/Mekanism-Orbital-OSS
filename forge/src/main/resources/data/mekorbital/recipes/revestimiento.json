@@ -1,0 +1,18 @@
+{
+  "type": "mekmm:stamper",
+  "input": {
+    "ingredient": {
+      "item": "mekorbital:chapa"
+    },
+    "amount": 2
+  },
+  "output": {
+    "item": "mekorbital:revestimiento",
+    "count": 1
+  },
+  "mold": {
+    "ingredient": {
+      "item": "mekanism:steel_casing"
+    }
+  }
+}

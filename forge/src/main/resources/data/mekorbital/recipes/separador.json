@@ -1,0 +1,13 @@
+{
+  "type": "mekmm:lathe",
+  "input": {
+    "ingredient": {
+      "tag": "forge:ingots/osmium"
+    },
+    "amount": 1
+  },
+  "output": {
+    "item": "mekorbital:separador",
+    "count": 2
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "mekorbital:preforma"
+  },
+  "result": "mekorbital:loseta",
+  "experience": 0,
+  "cookingtime": 200
+}

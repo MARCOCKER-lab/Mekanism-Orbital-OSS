@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:tejido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:acople",
+    "count": 1
+  }
+}

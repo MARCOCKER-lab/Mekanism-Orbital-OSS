@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:alunizaje",
+  "display": {
+    "icon": {
+      "item": "mekorbital:bandera"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.bandera"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.bandera.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

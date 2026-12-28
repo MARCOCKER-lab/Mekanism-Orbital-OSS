@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "A",
+    "I",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:nbt",
+      "item": "mekanism:ingot_steel"
+    },
+    "I": {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_infused"
+    }
+  },
+  "result": {
+    "item": "mekorbital:anclaje_mural",
+    "count": 4
+  }
+}

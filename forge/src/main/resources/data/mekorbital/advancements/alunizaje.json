@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:l01",
+  "display": {
+    "icon": {
+      "item": "mekorbital:capsula"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.alunizaje"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.alunizaje.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

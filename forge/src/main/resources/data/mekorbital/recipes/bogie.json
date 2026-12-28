@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:rueda"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:rueda"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:rueda"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:rueda"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:bogie",
+    "count": 1
+  }
+}

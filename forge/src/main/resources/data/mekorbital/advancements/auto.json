@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:campamento",
+  "display": {
+    "icon": {
+      "item": "mekorbital:r01"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.auto"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.auto.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

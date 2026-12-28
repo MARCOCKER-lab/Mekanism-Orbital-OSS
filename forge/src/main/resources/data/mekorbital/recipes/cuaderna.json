@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:cuaderna",
+    "count": 1
+  }
+}

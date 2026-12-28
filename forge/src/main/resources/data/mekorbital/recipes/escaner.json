@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:elite_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:cabezal"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:escaner",
+    "count": 1
+  }
+}

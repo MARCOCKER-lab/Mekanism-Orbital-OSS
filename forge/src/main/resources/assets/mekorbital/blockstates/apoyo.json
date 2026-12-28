@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/apoyo",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/apoyo",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/apoyo",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/apoyo",
+      "y": 270
+    }
+  }
+}

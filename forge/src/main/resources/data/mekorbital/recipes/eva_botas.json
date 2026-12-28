@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:botas"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:eva_botas",
+    "count": 1
+  }
+}

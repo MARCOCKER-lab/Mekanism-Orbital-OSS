@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "mekorbital:block/lunar_gold_alt",
+    "up": "mekorbital:block/lunar_gold_alt",
+    "down": "mekorbital:block/lunar_gold",
+    "north": "mekorbital:block/lunar_gold_alt",
+    "south": "mekorbital:block/lunar_gold_alt",
+    "east": "mekorbital:block/lunar_gold",
+    "west": "mekorbital:block/lunar_gold"
+  }
+}

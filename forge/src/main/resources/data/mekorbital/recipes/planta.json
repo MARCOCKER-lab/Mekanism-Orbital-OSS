@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:bastidor_lunar"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:acople"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:fundidor_hielo"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:compactador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:estante"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:estante"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:caja"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:planta",
+    "count": 1
+  }
+}

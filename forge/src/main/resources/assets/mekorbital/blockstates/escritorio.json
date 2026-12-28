@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/escritorio",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mekorbital:block/escritorio",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "mekorbital:block/escritorio",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "mekorbital:block/escritorio",
+      "y": 90
+    }
+  }
+}

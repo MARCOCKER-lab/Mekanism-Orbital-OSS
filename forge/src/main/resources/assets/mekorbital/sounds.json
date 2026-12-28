@@ -1,0 +1,140 @@
+{
+  "cabin": {
+    "subtitle": "subtitles.mekorbital.cabin",
+    "sounds": [
+      "mekorbital:cabin"
+    ]
+  },
+  "thrust": {
+    "subtitle": "subtitles.mekorbital.thrust",
+    "sounds": [
+      "mekorbital:thrust"
+    ]
+  },
+  "descent": {
+    "subtitle": "subtitles.mekorbital.descent",
+    "sounds": [
+      "mekorbital:descent"
+    ]
+  },
+  "capture": {
+    "subtitle": "subtitles.mekorbital.capture",
+    "sounds": [
+      "mekorbital:capture"
+    ]
+  },
+  "winch": {
+    "subtitle": "subtitles.mekorbital.winch",
+    "sounds": [
+      "mekorbital:winch"
+    ]
+  },
+  "leak": {
+    "subtitle": "subtitles.mekorbital.leak",
+    "sounds": [
+      "mekorbital:leak"
+    ]
+  },
+  "weld": {
+    "subtitle": "subtitles.mekorbital.weld",
+    "sounds": [
+      "mekorbital:weld"
+    ]
+  },
+  "cycle": {
+    "subtitle": "subtitles.mekorbital.cycle",
+    "sounds": [
+      "mekorbital:cycle"
+    ]
+  },
+  "lock": {
+    "subtitle": "subtitles.mekorbital.lock",
+    "sounds": [
+      "mekorbital:lock"
+    ]
+  },
+  "radio": {
+    "subtitle": "subtitles.mekorbital.radio",
+    "sounds": [
+      "mekorbital:radio"
+    ]
+  },
+  "alarm": {
+    "subtitle": "subtitles.mekorbital.alarm",
+    "sounds": [
+      "mekorbital:alarm"
+    ]
+  },
+  "countdown": {
+    "subtitle": "subtitles.mekorbital.countdown",
+    "sounds": [
+      "mekorbital:countdown"
+    ]
+  },
+  "count_tick": {
+    "subtitle": "subtitles.mekorbital.count_tick",
+    "sounds": [
+      "mekorbital:count_tick"
+    ]
+  },
+  "count_final": {
+    "subtitle": "subtitles.mekorbital.count_final",
+    "sounds": [
+      "mekorbital:count_final"
+    ]
+  },
+  "start": {
+    "subtitle": "subtitles.mekorbital.start",
+    "sounds": [
+      "mekorbital:start"
+    ]
+  },
+  "settle": {
+    "subtitle": "subtitles.mekorbital.settle",
+    "sounds": [
+      "mekorbital:settle"
+    ]
+  },
+  "engine": {
+    "subtitle": "subtitles.mekorbital.engine",
+    "sounds": [
+      "mekorbital:engine"
+    ]
+  },
+  "signal": {
+    "subtitle": "subtitles.mekorbital.signal",
+    "sounds": [
+      "mekorbital:signal"
+    ]
+  },
+  "vent": {
+    "subtitle": "subtitles.mekorbital.vent",
+    "sounds": [
+      "mekorbital:vent"
+    ]
+  },
+  "motor": {
+    "subtitle": "subtitles.mekorbital.motor",
+    "sounds": [
+      "mekorbital:motor"
+    ]
+  },
+  "scan": {
+    "subtitle": "subtitles.mekorbital.scan",
+    "sounds": [
+      "mekorbital:scan"
+    ]
+  },
+  "click": {
+    "subtitle": "subtitles.mekorbital.click",
+    "sounds": [
+      "mekorbital:click"
+    ]
+  },
+  "open": {
+    "subtitle": "subtitles.mekorbital.open",
+    "sounds": [
+      "mekorbital:open"
+    ]
+  }
+}

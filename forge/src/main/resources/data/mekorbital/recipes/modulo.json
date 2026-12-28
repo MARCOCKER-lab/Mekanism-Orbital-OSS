@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:casco"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:bastidor_lunar"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:acople"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:acople"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:modulo",
+    "count": 1
+  }
+}

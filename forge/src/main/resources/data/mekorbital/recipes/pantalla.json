@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:arnes"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:pantalla",
+    "count": 1
+  }
+}

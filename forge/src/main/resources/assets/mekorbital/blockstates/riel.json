@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "facing=north,vertical=false": {
+      "model": "mekorbital:block/riel",
+      "y": 0
+    },
+    "facing=north,vertical=true": {
+      "model": "mekorbital:block/riel",
+      "y": 0,
+      "x": 90
+    },
+    "facing=east,vertical=false": {
+      "model": "mekorbital:block/riel",
+      "y": 90
+    },
+    "facing=east,vertical=true": {
+      "model": "mekorbital:block/riel",
+      "y": 90,
+      "x": 90
+    },
+    "facing=south,vertical=false": {
+      "model": "mekorbital:block/riel",
+      "y": 180
+    },
+    "facing=south,vertical=true": {
+      "model": "mekorbital:block/riel",
+      "y": 180,
+      "x": 90
+    },
+    "facing=west,vertical=false": {
+      "model": "mekorbital:block/riel",
+      "y": 270
+    },
+    "facing=west,vertical=true": {
+      "model": "mekorbital:block/riel",
+      "y": 270,
+      "x": 90
+    }
+  }
+}

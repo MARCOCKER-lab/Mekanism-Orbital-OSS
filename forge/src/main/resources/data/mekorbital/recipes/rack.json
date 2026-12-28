@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:revestimiento"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:arnes"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:rack",
+    "count": 1
+  }
+}

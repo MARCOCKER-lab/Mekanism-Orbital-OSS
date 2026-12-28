@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_logistical_transporter"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:estante",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:brazo_torre"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:brazo_torre"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:controlador"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:erector",
+    "count": 1
+  }
+}

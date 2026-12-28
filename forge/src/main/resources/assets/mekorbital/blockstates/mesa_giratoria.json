@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/mesa_giratoria",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/mesa_giratoria",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/mesa_giratoria",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/mesa_giratoria",
+      "y": 270
+    }
+  }
+}

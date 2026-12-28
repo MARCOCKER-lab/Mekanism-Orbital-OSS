@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/almohadilla",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/almohadilla",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/almohadilla",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/almohadilla",
+      "y": 270
+    }
+  }
+}

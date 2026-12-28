@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/planta_lunar",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mekorbital:block/planta_lunar",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "mekorbital:block/planta_lunar",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "mekorbital:block/planta_lunar",
+      "y": 90
+    }
+  }
+}

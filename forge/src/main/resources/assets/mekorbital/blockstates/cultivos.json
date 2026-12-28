@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/cultivos",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mekorbital:block/cultivos",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "mekorbital:block/cultivos",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "mekorbital:block/cultivos",
+      "y": 90
+    }
+  }
+}

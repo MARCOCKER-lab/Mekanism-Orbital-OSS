@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:pecho"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:energy_tablet"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:advanced_chemical_tank"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:manta"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:manta"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:eva_pecho",
+    "count": 1
+  }
+}

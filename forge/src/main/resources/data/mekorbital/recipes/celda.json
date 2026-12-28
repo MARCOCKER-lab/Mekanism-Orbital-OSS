@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:energy_tablet"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:celda",
+    "count": 1
+  }
+}

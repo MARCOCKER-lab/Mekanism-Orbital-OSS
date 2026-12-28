@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_atomic"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_atomic"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:orejetas",
+    "count": 1
+  }
+}

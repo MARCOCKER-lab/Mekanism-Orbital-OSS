@@ -1,0 +1,55 @@
+plugins { id 'net.minecraftforge.gradle' version '[6.0,6.2)' }
+version = '0.1.4'
+group = 'ar.orbital'
+base { archivesName = 'Mekanism-Orbital-1.20.1' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+if (project.hasProperty('smoke')) {
+    sourceSets.main.java.srcDir 'src/smoke/java'
+}
+
+minecraft {
+    accessTransformer = file('src/main/resources/META-INF/accesstransformer.cfg')
+    mappings channel: 'official', version: '1.20.1'
+    copyIdeResources = false
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            property 'mixin.env.remapRefMap','true'
+            property 'mixin.env.refMapRemappingFile',file('build/createSrgToMcp/output.srg').absolutePath
+            property 'forge.enabledGameTestNamespaces','mekorbital'
+            mods { mekorbital { source sourceSets.main } }
+        }
+        client {
+            if (project.hasProperty('smoke')) {
+                property 'mekorbital.smoke','true'
+                if (project.hasProperty('station')) property 'mekorbital.station','true'
+                if (project.hasProperty('demo')) property 'mekorbital.demo','true'
+                args '--width','1280','--height','720'
+                if (project.hasProperty('film')) {
+                    property 'mekorbital.film','true'
+                    property 'mekorbital.ffmpeg',System.getenv('FFMPEG')
+                }
+            }
+        }
+        server { args '--nogui' }
+        // Las plataformas de GameTest no deben persistir en el perfil interactivo.
+        gameTestServer { workingDirectory project.file('build/gametest') }
+    }
+}
+repositories { flatDir { dirs 'libs','../Entrega/mods' } }
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.28'
+    implementation fg.deobf('local:Mekanism:1.20.1-10.4.16.80')
+    implementation fg.deobf('local:MekanismGenerators:1.20.1-10.4.16.80')
+    implementation fg.deobf('local:MekanismAdditions:1.20.1-10.4.16.80')
+    implementation fg.deobf('local:MekanismTools:1.20.1-10.4.16.80')
+    implementation fg.deobf('local:mekmm:1.20.1-1.2.1')
+    // API de compilación local para builds offline. JEI se instala a elección del cliente.
+    compileOnly files('api/jei-1.20.1-common-api-15.75.0.244.jar')
+}
+jar {
+    manifest { attributes('Implementation-Version': project.version) }
+    finalizedBy 'reobfJar'
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

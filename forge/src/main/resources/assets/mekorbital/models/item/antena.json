@@ -1,0 +1,124 @@
+{
+  "parent": "mekorbital:block/antena",
+  "display": {
+    "gui": {
+      "rotation": [
+        24,
+        34,
+        0
+      ],
+      "translation": [
+        0,
+        -1.65,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.42,
+        0.42
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.231,
+        0.231,
+        0.231
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        -1.65,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.42,
+        0.42
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        10,
+        40,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.294,
+        0.294,
+        0.294
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        10,
+        40,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.294,
+        0.294,
+        0.294
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        65,
+        40,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        0
+      ],
+      "scale": [
+        0.231,
+        0.231,
+        0.231
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        65,
+        40,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        0
+      ],
+      "scale": [
+        0.231,
+        0.231,
+        0.231
+      ]
+    }
+  }
+}

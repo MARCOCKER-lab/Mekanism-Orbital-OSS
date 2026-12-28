@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ala"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:ala_solar",
+    "count": 4
+  }
+}

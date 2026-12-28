@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:aporte"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:aporte"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:rueda",
+    "count": 1
+  }
+}

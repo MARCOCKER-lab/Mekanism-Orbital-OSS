@@ -1,0 +1,110 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "mekorbital:block/iss_oro",
+    "iss_canto": "mekorbital:block/iss_canto",
+    "iss_oro": "mekorbital:block/iss_oro",
+    "iss_azul": "mekorbital:block/iss_azul"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        7,
+        0
+      ],
+      "to": [
+        16,
+        9,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#iss_canto",
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "forge_data": {
+            "block_light": 9,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        },
+        "south": {
+          "texture": "#iss_canto",
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "forge_data": {
+            "block_light": 9,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        },
+        "east": {
+          "texture": "#iss_canto",
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "forge_data": {
+            "block_light": 9,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        },
+        "west": {
+          "texture": "#iss_canto",
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "forge_data": {
+            "block_light": 9,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        },
+        "up": {
+          "texture": "#iss_oro",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "forge_data": {
+            "block_light": 15,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        },
+        "down": {
+          "texture": "#iss_azul",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "forge_data": {
+            "block_light": 13,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        }
+      },
+      "shade": false
+    }
+  ]
+}

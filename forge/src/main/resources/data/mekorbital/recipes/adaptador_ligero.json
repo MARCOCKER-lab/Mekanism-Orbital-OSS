@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:apoyo"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:apoyo"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:apoyo"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:apoyo"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:adaptador_ligero",
+    "count": 1
+  }
+}

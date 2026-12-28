@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "mekorbital:alumina"
+  },
+  "result": "mekorbital:aluminio",
+  "experience": 0,
+  "cookingtime": 100
+}

@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:despegue",
+  "display": {
+    "icon": {
+      "item": "mekorbital:brazo_torre"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.captura"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.captura.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

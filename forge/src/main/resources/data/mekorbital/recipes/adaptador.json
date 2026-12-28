@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:adaptador",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:habitat",
+  "display": {
+    "icon": {
+      "item": "mekorbital:puerto"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.acople"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.acople.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

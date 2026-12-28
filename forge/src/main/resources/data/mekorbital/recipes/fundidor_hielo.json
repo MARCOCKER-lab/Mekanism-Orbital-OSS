@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:revestimiento"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:revestimiento"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:revestimiento"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:revestimiento"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_thermodynamic_conductor"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:elite_fluid_tank"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:caja"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:fundidor_hielo",
+    "count": 1
+  }
+}

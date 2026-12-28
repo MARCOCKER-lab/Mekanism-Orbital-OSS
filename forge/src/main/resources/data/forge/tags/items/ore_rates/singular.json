@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "mekorbital:lunar_ilmenite",
+    "mekorbital:lunar_bauxite",
+    "mekorbital:lunar_osmium",
+    "mekorbital:lunar_tin",
+    "mekorbital:lunar_gold"
+  ]
+}

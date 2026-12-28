@@ -1,0 +1,8 @@
+* -text
+*.sh text eol=lf
+*.yml text eol=lf
+forge/gradlew text eol=lf
+*.jar binary
+*.nbt binary
+*.png binary
+*.ogg binary

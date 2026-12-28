@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:hoja_radiador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:hoja_radiador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:hoja_radiador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:hoja_radiador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:arnes"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:radiador",
+    "count": 1
+  }
+}

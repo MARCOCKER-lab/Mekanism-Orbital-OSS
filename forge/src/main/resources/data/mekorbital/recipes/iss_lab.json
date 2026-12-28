@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:casco"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:rack"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:rack"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ventana"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:escritorio"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:elite_control_circuit"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:iss_lab",
+    "count": 1
+  }
+}

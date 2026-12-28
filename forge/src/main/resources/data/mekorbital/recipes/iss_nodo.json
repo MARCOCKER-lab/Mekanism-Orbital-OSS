@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:casco"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:arnes"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:arnes"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:elite_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:brazo"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:iss_nodo",
+    "count": 1
+  }
+}

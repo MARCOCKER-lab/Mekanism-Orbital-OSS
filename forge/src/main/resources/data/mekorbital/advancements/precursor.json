@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:radio",
+  "display": {
+    "icon": {
+      "item": "mekorbital:cofia"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.precursor"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.precursor.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

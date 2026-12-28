@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekanismgenerators:solar_panel"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanismgenerators:solar_panel"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:hoja_solar",
+    "count": 1
+  }
+}

@@ -1,0 +1,219 @@
+# Programa del taller · Una fila por operación
+# producto[*cantidad] | proceso | ticks | FE/t | insumos separados por espacios, con multiplicador opcional
+# Los conjuntos físicos se agregan para el cálculo. No se transforman en un ítem.
+[Arranque y útiles]
+laminador|mesa|0|0|carcasa piston*2 avanzado*2 acero*4
+banco|mesa|0|0|carcasa mesa_de_trabajo tolva basico*2 infundida*4
+matriz|mesa|0|0|acero*2 basico
+util_juntas|mesa|0|0|acero*2 hdpe
+util_electronica|mesa|0|0|cobre*2 basico
+util_estructuras|mesa|0|0|acero*2 piston
+util_trajes|mesa|0|0|hilo*2 hdpe
+soporte|banco|40|30|chapa acero
+cuna|banco|180|100|larguero*4 actuador*2
+taller|obra|0|0|laminador banco matriz util_juntas util_electronica util_estructuras util_trajes soporte*7 cuna
+[Metal y servicio]
+chapa*2|laminador|100|80|acero*4
+panel|curvado|900|120|chapa*3 infundida
+aporte*4|alambre|900|60|acero osmio
+larguero*2|perfil|900|100|infundida chapa*2
+sello*4|banco|80|40|hdpe slime
+actuador*2|banco|160|120|piston*2 reforzada*2 avanzado
+caja|banco|200|160|carcasa elite basico*2 vidrio
+mamparo|bastidor|300|200|panel*4 larguero*2 sello*4
+motor|bastidor|400|240|carcasa reforzada*4 osmio*2 avanzado
+manta|banco|120|60|hdpe*2 lana*2 cobre
+preforma|banco|100|80|ladrillo_negro*4 cuarzo*2 polvo_obsidiana
+loseta|horno|200|nativo|preforma
+arnes|banco|100|80|cobre*4 basico*2 sello*2
+antena|banco|80|50|cobre*2 basico hdpe
+celda|banco|100|80|tableta chapa sello
+bateria|banco|120|90|celda*5
+banco_12|bastidor|300|150|bateria*12 arnes*2
+filtro|banco|80|40|sustrato*2 carbon_enriquecido sello
+[Instalaciones]
+revestimiento|banco|50|40|chapa*2
+estructura|banco|60|60|revestimiento larguero
+controlador|banco|120|100|caja reforzada*2
+puerto_fe|banco|60|60|revestimiento basico cable
+puerto_fluido|banco|60|60|revestimiento basico tubo_liquido
+puerto_gas|banco|60|60|revestimiento basico tubo_gas
+puerto_calor|banco|60|60|revestimiento basico conductor
+puerto_datos|banco|60|60|revestimiento basico comparador
+nucleo|bastidor|300|220|carcasa atomica*2 elite*2
+reactor|obra|0|0|estructura*8 nucleo controlador puerto_gas*3 puerto_fluido puerto_fe puerto_calor revestimiento*11
+colector|bastidor|240|160|puerto_fluido*2 puerto_gas puerto_fe controlador tanque_fluido*2 manta*2
+riel*4|banco|120|80|larguero*2 infundida
+cabezal|banco|180|120|actuador atomica avanzado osmio
+grua|bastidor|300|180|cabezal*2 cuna controlador
+estante|banco|80|60|larguero*2 chapa*2 transportador
+mesa_giratoria|bastidor|260|140|cuna actuador*2 estructura*4
+escaner|banco|180|140|vidrio elite cabezal
+portico|obra|0|0|estructura*244 riel*154 grua cabezal*2 mesa_giratoria*2 estante*12 escaner controlador puerto_fe puerto_datos
+revision|bastidor|240|120|actuador*2 caja arnes*2
+pavimento|banco|20|20|chapa
+refractario|banco|40|40|pavimento ladrillo_nether
+apoyo|banco|100|100|estructura actuador reforzada
+baliza|banco|40|40|lampara basico
+plataforma|obra|0|0|refractario*81 estructura*258 apoyo*8 controlador puerto_fluido*3 puerto_fe puerto_gas puerto_datos baliza*4 pavimento*157
+brazo_torre|bastidor|260|150|actuador*4 larguero*4
+almohadilla|banco|100|60|manta*2 reforzada*2
+umbilical|bastidor|220|140|brazo_torre arnes puerto_fluido puerto_gas
+torre|obra|0|0|estructura*412 riel*116 grua umbilical*2 bateria pasarela
+pasarela|bastidor|120|80|larguero*6 chapa*4 actuador
+captura|obra|0|0|brazo_torre*2 almohadilla*2 mesa_giratoria controlador cuna
+receptor|banco|100|70|elite cobre*2
+parabolica|obra|0|0|estructura*9 actuador*2 caja chapa*12 receptor
+frente_blanco|banco|100|60|hdpe chapa blanco
+bus_datos*4|mesa|0|0|cobre redstone
+escritorio|mesa|0|0|frente_blanco*2 vidrio elite*2 carcasa acero*2 receptor
+linea_ligera|obra|0|0|riel*70 erector adaptador_ligero carro cuna*2 cabezal*2
+adaptador_ligero|bastidor|200|150|larguero*4 apoyo*4
+erector|bastidor|260|160|brazo_torre*2 controlador
+carro|bastidor|220|160|cuna actuador*2 larguero*2
+[Etapas pesadas y revisiones]
+anillo|en_portico|0|0|panel*4 larguero*2 aporte*4 sello*4
+superficie|banco|100|90|chapa*2 actuador
+adaptador|bastidor|160|140|larguero*4 chapa*4
+puerta|bastidor|180|120|chapa*4 actuador*2 sello*4
+nariz|bastidor|200|160|panel*4 larguero*2
+etapa_a|en_portico|0|0|anillo*6 mamparo*3 cuna motor*33 superficie*4 arnes*2 caja antena adaptador
+etapa_b|en_portico|0|0|anillo*6 mamparo*3 cuna motor*3 superficie*4 puerta nariz arnes*2 caja antena
+bancada|bastidor|240|200|actuador*2 atomica*2 elite arnes
+reserva|bastidor|200|150|mamparo manta*2 sello*4 arnes
+orejetas|bastidor|180|120|larguero*2 atomica*2 sello*2
+guia|banco|160|140|definitivo caja
+retorno|obra|0|0|actuador*4 caja reserva orejetas guia
+a_recuperable|obra|0|0|etapa_a bancada*2 retorno
+b_recuperable|obra|0|0|etapa_b bancada retorno loseta*12 reforzada*12
+pesada|portico|36000|600|a_recuperable b_recuperable
+desechable|portico|36000|600|etapa_a etapa_b manta*12
+reposicion_b|portico|20400|600|b_recuperable
+reposicion_a|portico|20400|600|a_recuperable
+reapilar|portico|4800|600|-
+rev_corta|revision|1200|100|-
+rev_larga|revision|1800|100|-
+quinta_a|revision|6000|100|orejetas
+quinta_b|revision|6000|100|orejetas loseta*12
+quinta_f|revision|6000|100|pata*4
+cambio|revision|1800|100|motor
+[Satélites]
+bus|bastidor|400|180|caja larguero*2 arnes bateria solar*2 antena actuador
+bateria_extra|banco|140|90|celda*6
+repetidor|bastidor|220|140|bus antena*2 elite bateria_extra
+telescopio|bastidor|320|140|bus vidrio*4 catalejo*2 actuador*2 elite manta*2
+espia|bastidor|220|140|bus catalejo vidrio*2 actuador*2 caja
+pulso_ficticio|bastidor|400|180|bus definitivo*2 bateria*2 cristal_amatista*4
+l01|bastidor|240|150|repetidor caja actuador manta*2
+[Material de estación]
+alumina*2|prc|120|nativo|arcilla*4 agua_mb*100 h2*100
+aluminio|horno|200|nativo|alumina
+ligera*2|laminador|900|100|aluminio*3 cobre
+cuaderna|banco|180|120|larguero*2 ligera*2 reforzada
+tejido*4|laminador|900|70|hdpe hilo*2
+cubierta|banco|100|70|tejido*2 cuarzo manta
+pelicula*2|banco|80|60|tejido*2 hdpe pepita*2
+separador*2|laminador|100|80|osmio
+escudo|banco|120|80|ligera tejido separador*2
+panel_blanco*2|banco|100|80|ligera tejido*2 hdpe
+hoja_solar|banco|180|120|solar*2 ligera vidrio cobre
+hoja_radiador|banco|140|100|ligera*2 cobre*2 conductor
+ventana|banco|120|90|vidrio*3 hdpe sello*2 ligera
+asiento|banco|100|60|ligera tejido*2 sello
+paso|bastidor|220|130|ligera*2 cuaderna sello*4
+puerto|bastidor|240|150|paso actuador*2 arnes sello*4
+brazo|bastidor|320|180|actuador*4 larguero*2 caja
+casco|bastidor|1200|250|ligera*8 cuaderna*2 paso*2 puerto*2 cubierta*6 escudo*4 panel_blanco*4 arnes*2 caja antena
+viga|bastidor|400|180|larguero*8 cuaderna*4 arnes*2
+ala|bastidor|460|200|hoja_solar*8 actuador*2 arnes avanzado
+radiador|bastidor|260|140|hoja_radiador*4 actuador arnes
+ventilador|banco|80|70|cobre basico actuador
+litera|banco|160|80|tejido*4 lana*2 larguero*2 ventilador
+armario|banco|100|60|rack sello*2
+percha|banco|120|100|larguero*2 tubo_gas cable basico
+rack|banco|180|130|ligera*2 revestimiento arnes
+analizador|banco|240|130|rack escaner
+pantalla|banco|180|90|vidrio*3 basico arnes
+memoria|banco|120|80|elite cuarzo*2
+plato|banco|240|120|antena actuador*2 receptor
+pasamanos*4|banco|100|60|acero*2 infundida
+ancla_eva|banco|100|70|acero infundida hilo*3 actuador
+maniobra|banco|140|90|envase avanzado actuador
+[ISS modular]
+iss_centro|bastidor|800|260|casco banco_12 antena hoja_solar*8 brazo
+iss_nodo|bastidor|600|240|casco puerto*4 arnes*2 elite brazo
+iss_energia|bastidor|800|260|viga ala*4 radiador*2 banco_12
+iss_reciclaje|bastidor|720|240|casco tanque_fluido*2 tanque_gas*2 filtro*2 electrolizador bomba*2
+iss_habitat|bastidor|500|180|casco litera armario*2 ventana ventilador
+iss_esclusa|bastidor|600|210|casco puerta*2 tanque_gas percha*2 manta*4 eva_casco*2 eva_pecho*2 eva_pantalon*2 eva_botas*2
+iss_radio|bastidor|600|200|casco escritorio*2 definitivo plato*2 bateria pantalla rack
+iss_lab|bastidor|700|220|casco rack*2 ventana escritorio elite
+iss_cupula|bastidor|500|180|casco ventana*7 actuador*7
+muelle|bastidor|900|250|viga puerto*2 brazo cuna colector caja
+[Vehículos ligeros]
+curso|en_linea|0|0|panel*2 larguero sello*2 aporte*2
+pata|banco|120|100|actuador larguero*2
+primera|en_linea|0|0|curso*4 mamparo*2 motor*2 antena caja pata*4 superficie*4
+segunda|en_linea|0|0|curso*2 mamparo*2 motor antena caja
+cofia|bastidor|300|160|ligera*6 sello*4 actuador*2
+sonda|banco|200|100|actuador osmio avanzado vidrio
+sensores|banco|160|100|sonda receptor conductor
+rv01|bastidor|2400|160|rueda*6 larguero*2 catalejo antena bateria hoja_solar*2 actuador*2 sonda caja
+descensor|bastidor|1800|180|cuna plato actuador*4 bateria hoja_solar*2 caja toma sensores
+rampa|banco|120|90|larguero*2 ligera*3 actuador
+falcon_carga|linea|9600|300|primera segunda cofia rv01 descensor
+paracaidas|banco|100|60|lana*3 hilo*2
+dragon|en_linea|0|0|mamparo panel*4 vidrio*2 sello*8 puerto caja antena asiento*2 arnes loseta*4 paracaidas*6 tanque_gas bateria filtro*2
+tronco|en_linea|0|0|larguero*2 solar*2 radiador bateria arnes
+envase|banco|80|60|chapa sello*2
+falcon_dragon|linea|19200|300|primera segunda dragon tronco envase*4
+revuelo_dragon|linea|8400|300|segunda tronco filtro*2
+[Trajes y consumibles]
+casco_cabina|banco|180|100|vidrio*2 sello*2 hdpe basico
+pecho|banco|180|100|hdpe*2 sello*4 arnes scuba tableta filtro
+pantalon|banco|150|80|hdpe*2 lana*2 sello*2
+botas|banco|120|80|chapa*2 sello*2 lana*2
+traje|obra|0|0|casco_cabina pecho pantalon botas
+eva_casco|bastidor|100|180|casco_cabina oro vidrio*2 avanzado sello
+eva_pecho|bastidor|100|180|pecho tableta tanque_gas sello manta*2
+eva_pantalon|bastidor|100|180|pantalon manta*2 piston*2
+eva_botas|bastidor|100|180|botas reforzada*2
+forro|banco|180|90|hdpe*4 manta*2
+[Expedición lunar]
+tanque_aux|bastidor|9600|300|panel*8 cuaderna*4 mamparo*3 manta*12 sello*16 valvula*2 arnes*2 actuador*2 caja
+cisterna|bastidor|1200|220|cuna tanque_fluido*2 valvula*2 manta*4 arnes
+capsula|bastidor|7200|240|panel*4 ventana*2 puerto asiento*2 sello*8 caja antena bateria tanque_gas filtro*2 motor actuador*4 larguero*4 arnes*2
+palet|bastidor|360|150|cuna*2 larguero*4 actuador*2 arnes
+rueda|banco|100|80|ligera aporte*2
+toma|banco|100|80|cable basico sello
+m01|bastidor|4800|210|cuaderna*4 rueda*6 actuador*3 larguero*2 ligera*6 ventana*2 cubierta*4 paso sello*8 caja antena analizador percha litera tanque_gas filtro toma banco_12 hoja_solar*8 compactador acople
+r01|bastidor|1800|140|rueda*4 larguero*2 actuador*2 asiento*2 avanzado antena bateria arnes
+bandera|banco|120|60|tejido*3 celeste*2 pepita ligera larguero
+compactador|banco|200|100|carcasa piston*2 avanzado ligera*2
+placa|compactador|100|80|regolito*4
+cimiento|obra|0|0|cuaderna placa*4
+[Colonia y flota]
+bastidor_lunar|bastidor|420|180|cuaderna*4 larguero*4 actuador*4 arnes
+acople|bastidor|220|150|puerto sello*2 tejido ligera
+bogie|bastidor|300|160|rueda*4 larguero*2 actuador
+modulo|bastidor|600|200|casco bastidor_lunar acople*2
+nodo_lunar|bastidor|1200|210|modulo acople*4 bateria litera*2 ventilador tanque_gas*2 filtro*2 radiador puerta*2
+red_lunar|bastidor|1200|240|bastidor_lunar ala*4 banco_12*10 cable*16
+radio_lunar|bastidor|800|180|modulo escritorio plato bateria elite*2 memoria
+bandeja|banco|100|70|revestimiento tejido*2
+luz|banco|90|70|vidrio redstone
+nutrientes|banco|80|60|harina_hueso*4 sustrato
+fibra*4|compactador|100|80|regolito*2
+raices|banco|60|40|fibra sustrato
+huerta|bastidor|1000|220|modulo bandeja*8 luz*4 bomba*2 tanque_fluido nutrientes tanque_gas*2 elite ventilador semillas*8
+garaje|bastidor|900|220|bastidor_lunar acople ligera*8 puerta*2 actuador*4 toma*2 arnes*2 caja estante
+tractor|bastidor|2200|180|bogie*2 caja bateria*2 actuador*2 antena asiento arnes
+excavadora|bastidor|2800|210|tractor brazo cabezal*2 estante
+camion|bastidor|2400|180|tractor estante*4 actuador*2 puerta
+prospector|bastidor|1800|170|r01 escaner
+fundidor_hielo|bastidor|360|150|revestimiento*4 conductor tanque_fluido caja
+planta|bastidor|900|180|bastidor_lunar acople fundidor_hielo compactador estante*2 caja
+habitat_lunar|bastidor|600|180|modulo litera ventilador armario*2 ventana
+lab_lunar|bastidor|600|200|modulo analizador ventana escritorio
+taller_lunar|bastidor|600|200|modulo banco revision percha
+agua_lunar_mb*250|fundidor|100|80|hielo_lunar

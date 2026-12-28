@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:viga"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:brazo"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:cuna"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:colector"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:caja"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:muelle",
+    "count": 1
+  }
+}

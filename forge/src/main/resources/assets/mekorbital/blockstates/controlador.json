@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/controlador",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mekorbital:block/controlador",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "mekorbital:block/controlador",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "mekorbital:block/controlador",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/esclusa",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mekorbital:block/esclusa",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "mekorbital:block/esclusa",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "mekorbital:block/esclusa",
+      "y": 90
+    }
+  }
+}

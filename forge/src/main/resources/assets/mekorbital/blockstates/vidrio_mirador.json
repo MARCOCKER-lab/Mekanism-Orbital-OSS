@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/vidrio_mirador",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/vidrio_mirador",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/vidrio_mirador",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/vidrio_mirador",
+      "y": 270
+    }
+  }
+}

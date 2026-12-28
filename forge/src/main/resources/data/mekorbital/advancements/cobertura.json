@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:radio",
+  "display": {
+    "icon": {
+      "item": "mekorbital:antena"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.cobertura"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.cobertura.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

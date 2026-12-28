@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mekorbital:frente_blanco"
+    },
+    {
+      "item": "mekorbital:frente_blanco"
+    },
+    {
+      "item": "minecraft:glass"
+    },
+    {
+      "item": "mekanism:elite_control_circuit"
+    },
+    {
+      "item": "mekanism:elite_control_circuit"
+    },
+    {
+      "item": "mekanism:steel_casing"
+    },
+    {
+      "item": "mekanism:ingot_steel"
+    },
+    {
+      "item": "mekanism:ingot_steel"
+    },
+    {
+      "item": "mekorbital:receptor"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:escritorio",
+    "count": 1
+  }
+}

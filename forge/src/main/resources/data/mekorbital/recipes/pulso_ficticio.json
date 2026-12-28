@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:bus"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:bateria"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:bateria"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:pulso_ficticio",
+    "count": 1
+  }
+}

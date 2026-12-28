@@ -1,0 +1,18 @@
+{
+  "name": "Mekanism Orbital • Java 17",
+  "image": "mcr.microsoft.com/devcontainers/java:3-17-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "24"
+    }
+  },
+  "postCreateCommand": "sha256sum -c nube/dependencias.sha256",
+  "remoteEnv": {
+    "JAVA_TOOL_OPTIONS": "-XX:ActiveProcessorCount=3"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["redhat.java", "openai.chatgpt"]
+    }
+  }
+}

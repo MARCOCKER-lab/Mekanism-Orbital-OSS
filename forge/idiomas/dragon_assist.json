@@ -1,0 +1,23 @@
+{
+  "mekorbital.dock.offer": ["%s · Alinear", "%s · Align"],
+  "mekorbital.dock.auto": ["Acople automático activo", "Auto-dock enabled"],
+  "mekorbital.dock.armed": ["Asistencia a 5 m", "Assist at 5 m"],
+  "mekorbital.dock.align": ["ALINEAR", "ALIGN"],
+  "mekorbital.dock.hold": ["Mantener", "Hold"],
+  "mekorbital.dock.center": ["Centrar", "Center"],
+  "mekorbital.dock.check": ["Validación", "Validation"],
+  "mekorbital.dock.count": ["en %s", "in %s"],
+  "mekorbital.dock.restore": ["%s · Auto", "%s · Auto"],
+  "mekorbital.dock.observer": ["Mando del piloto", "Pilot in control"],
+  "mekorbital.dock.off": ["FUERA DE EJE", "OFF AXIS"],
+  "mekorbital.dock.back": ["Retroceso", "Backoff"],
+  "mekorbital.dock.retry": ["Reintento auto", "Auto retry"],
+  "mekorbital.dock.hold5": ["Espera a 5 m", "Hold at 5 m"],
+  "mekorbital.dock.locked": ["Eje alineado", "On axis"],
+  "mekorbital.dock.cancel": ["Piloto automático", "Autopilot active"],
+  "mekorbital.dock.axes": ["%s %s  ·  %s %s", "%s %s  ·  %s %s"],
+  "mekorbital.dock.left": ["Izq.", "Left"],
+  "mekorbital.dock.right": ["Der.", "Right"],
+  "mekorbital.dock.up": ["Subir", "Up"],
+  "mekorbital.dock.down": ["Bajar", "Down"]
+}

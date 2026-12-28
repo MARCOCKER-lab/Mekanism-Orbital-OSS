@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:estructura"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:apoyo",
+    "count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_pressurized_tube"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_universal_cable"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_control_circuit"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:percha",
+    "count": 1
+  }
+}

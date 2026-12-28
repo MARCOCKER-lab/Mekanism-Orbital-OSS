@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/laminador",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mekorbital:block/laminador",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "mekorbital:block/laminador",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "mekorbital:block/laminador",
+      "y": 90
+    }
+  }
+}

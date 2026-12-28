@@ -1,0 +1,19 @@
+{
+  "type": "mekanism:rotary",
+  "gasInput": {
+    "gas": "mekorbital:precursor",
+    "amount": 1
+  },
+  "fluidOutput": {
+    "fluid": "mekorbital:aviation_fuel",
+    "amount": 1
+  },
+  "fluidInput": {
+    "fluid": "mekorbital:aviation_fuel",
+    "amount": 1
+  },
+  "gasOutput": {
+    "gas": "mekorbital:precursor",
+    "amount": 1
+  }
+}

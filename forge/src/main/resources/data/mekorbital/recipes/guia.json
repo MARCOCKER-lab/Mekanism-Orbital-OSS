@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:caja"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:guia",
+    "count": 1
+  }
+}

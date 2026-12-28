@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:acople",
+  "display": {
+    "icon": {
+      "item": "mekorbital:eva_casco"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.eva"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.eva.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

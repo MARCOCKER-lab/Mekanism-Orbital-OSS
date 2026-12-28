@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:light_gray_concrete"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:nether_brick"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:refractario",
+    "count": 1
+  }
+}

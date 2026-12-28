@@ -1,0 +1,2884 @@
+{
+  "variants": {
+    "column=0,facing=north,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_0",
+      "y": 0
+    },
+    "column=1,facing=east,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_0",
+      "y": 90
+    },
+    "column=1,facing=south,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_0",
+      "y": 180
+    },
+    "column=1,facing=west,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_0",
+      "y": 270
+    },
+    "column=1,facing=north,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_1",
+      "y": 0
+    },
+    "column=1,facing=east,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_1",
+      "y": 90
+    },
+    "column=1,facing=south,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_1",
+      "y": 180
+    },
+    "column=1,facing=west,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_1",
+      "y": 270
+    },
+    "column=1,facing=north,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_2",
+      "y": 0
+    },
+    "column=1,facing=east,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_2",
+      "y": 90
+    },
+    "column=1,facing=south,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_2",
+      "y": 180
+    },
+    "column=1,facing=west,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_1_2",
+      "y": 270
+    },
+    "column=2,facing=north,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 0
+    },
+    "column=2,facing=east,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 0
+    },
+    "column=2,facing=east,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 90
+    },
+    "column=2,facing=south,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 180
+    },
+    "column=2,facing=west,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 270
+    },
+    "column=2,facing=north,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 0
+    },
+    "column=2,facing=east,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 90
+    },
+    "column=2,facing=south,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 180
+    },
+    "column=2,facing=west,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 270
+    },
+    "column=3,facing=north,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_0",
+      "y": 0
+    },
+    "column=3,facing=east,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_0",
+      "y": 90
+    },
+    "column=3,facing=south,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_0",
+      "y": 180
+    },
+    "column=3,facing=west,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_0",
+      "y": 270
+    },
+    "column=3,facing=north,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_1",
+      "y": 0
+    },
+    "column=3,facing=east,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_1",
+      "y": 90
+    },
+    "column=3,facing=south,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_1",
+      "y": 180
+    },
+    "column=3,facing=west,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_1",
+      "y": 270
+    },
+    "column=3,facing=north,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_2",
+      "y": 0
+    },
+    "column=3,facing=east,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_2",
+      "y": 90
+    },
+    "column=3,facing=south,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_2",
+      "y": 180
+    },
+    "column=3,facing=west,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_3_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=0,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=0,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=0,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_1",
+      "y": 0
+    },
+    "column=1,facing=east,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_1",
+      "y": 90
+    },
+    "column=1,facing=south,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_1",
+      "y": 180
+    },
+    "column=1,facing=west,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_1",
+      "y": 270
+    },
+    "column=1,facing=north,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_1",
+      "y": 0
+    },
+    "column=1,facing=east,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_1",
+      "y": 90
+    },
+    "column=1,facing=south,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_1",
+      "y": 180
+    },
+    "column=1,facing=west,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_1",
+      "y": 270
+    },
+    "column=1,facing=north,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_1",
+      "y": 0
+    },
+    "column=1,facing=east,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_1",
+      "y": 90
+    },
+    "column=1,facing=south,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_1",
+      "y": 180
+    },
+    "column=1,facing=west,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_1",
+      "y": 270
+    },
+    "column=2,facing=north,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 0
+    },
+    "column=2,facing=east,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 0
+    },
+    "column=2,facing=east,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 90
+    },
+    "column=2,facing=south,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 180
+    },
+    "column=2,facing=west,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 270
+    },
+    "column=2,facing=north,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 0
+    },
+    "column=2,facing=east,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 90
+    },
+    "column=2,facing=south,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 180
+    },
+    "column=2,facing=west,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 270
+    },
+    "column=3,facing=north,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_1",
+      "y": 0
+    },
+    "column=3,facing=east,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_1",
+      "y": 90
+    },
+    "column=3,facing=south,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_1",
+      "y": 180
+    },
+    "column=3,facing=west,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_1",
+      "y": 270
+    },
+    "column=3,facing=north,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_1",
+      "y": 0
+    },
+    "column=3,facing=east,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_1",
+      "y": 90
+    },
+    "column=3,facing=south,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_1",
+      "y": 180
+    },
+    "column=3,facing=west,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_1",
+      "y": 270
+    },
+    "column=3,facing=north,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_1",
+      "y": 0
+    },
+    "column=3,facing=east,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_1",
+      "y": 90
+    },
+    "column=3,facing=south,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_1",
+      "y": 180
+    },
+    "column=3,facing=west,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_1",
+      "y": 270
+    },
+    "column=4,facing=north,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=1,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=1,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=1,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_2",
+      "y": 0
+    },
+    "column=1,facing=east,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_2",
+      "y": 90
+    },
+    "column=1,facing=south,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_2",
+      "y": 180
+    },
+    "column=1,facing=west,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_2",
+      "y": 0
+    },
+    "column=1,facing=east,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_2",
+      "y": 90
+    },
+    "column=1,facing=south,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_2",
+      "y": 180
+    },
+    "column=1,facing=west,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_2",
+      "y": 0
+    },
+    "column=1,facing=east,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_2",
+      "y": 90
+    },
+    "column=1,facing=south,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_2",
+      "y": 180
+    },
+    "column=1,facing=west,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_2",
+      "y": 270
+    },
+    "column=2,facing=north,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 0
+    },
+    "column=2,facing=east,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 0
+    },
+    "column=2,facing=east,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 90
+    },
+    "column=2,facing=south,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 180
+    },
+    "column=2,facing=west,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 270
+    },
+    "column=2,facing=north,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 0
+    },
+    "column=2,facing=east,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 90
+    },
+    "column=2,facing=south,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 180
+    },
+    "column=2,facing=west,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 270
+    },
+    "column=3,facing=north,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_2",
+      "y": 0
+    },
+    "column=3,facing=east,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_2",
+      "y": 90
+    },
+    "column=3,facing=south,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_2",
+      "y": 180
+    },
+    "column=3,facing=west,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_2",
+      "y": 270
+    },
+    "column=3,facing=north,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_2",
+      "y": 0
+    },
+    "column=3,facing=east,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_2",
+      "y": 90
+    },
+    "column=3,facing=south,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_2",
+      "y": 180
+    },
+    "column=3,facing=west,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_2",
+      "y": 270
+    },
+    "column=3,facing=north,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_2",
+      "y": 0
+    },
+    "column=3,facing=east,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_2",
+      "y": 90
+    },
+    "column=3,facing=south,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_2",
+      "y": 180
+    },
+    "column=3,facing=west,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=2,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=2,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=2,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_3",
+      "y": 0
+    },
+    "column=1,facing=east,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_3",
+      "y": 90
+    },
+    "column=1,facing=south,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_3",
+      "y": 180
+    },
+    "column=1,facing=west,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_3",
+      "y": 270
+    },
+    "column=1,facing=north,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_3",
+      "y": 0
+    },
+    "column=1,facing=east,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_3",
+      "y": 90
+    },
+    "column=1,facing=south,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_3",
+      "y": 180
+    },
+    "column=1,facing=west,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_3",
+      "y": 270
+    },
+    "column=1,facing=north,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_3",
+      "y": 0
+    },
+    "column=1,facing=east,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_3",
+      "y": 90
+    },
+    "column=1,facing=south,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_3",
+      "y": 180
+    },
+    "column=1,facing=west,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_3",
+      "y": 270
+    },
+    "column=2,facing=north,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 0
+    },
+    "column=2,facing=east,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 0
+    },
+    "column=2,facing=east,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 90
+    },
+    "column=2,facing=south,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 180
+    },
+    "column=2,facing=west,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 270
+    },
+    "column=2,facing=north,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 0
+    },
+    "column=2,facing=east,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 90
+    },
+    "column=2,facing=south,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 180
+    },
+    "column=2,facing=west,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 270
+    },
+    "column=3,facing=north,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_3",
+      "y": 0
+    },
+    "column=3,facing=east,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_3",
+      "y": 90
+    },
+    "column=3,facing=south,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_3",
+      "y": 180
+    },
+    "column=3,facing=west,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_3",
+      "y": 270
+    },
+    "column=3,facing=north,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_3",
+      "y": 0
+    },
+    "column=3,facing=east,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_3",
+      "y": 90
+    },
+    "column=3,facing=south,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_3",
+      "y": 180
+    },
+    "column=3,facing=west,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_3",
+      "y": 270
+    },
+    "column=3,facing=north,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_3",
+      "y": 0
+    },
+    "column=3,facing=east,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_3",
+      "y": 90
+    },
+    "column=3,facing=south,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_3",
+      "y": 180
+    },
+    "column=3,facing=west,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_3",
+      "y": 270
+    },
+    "column=4,facing=north,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=3,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=3,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=3,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_4",
+      "y": 0
+    },
+    "column=1,facing=east,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_4",
+      "y": 90
+    },
+    "column=1,facing=south,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_4",
+      "y": 180
+    },
+    "column=1,facing=west,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_4",
+      "y": 270
+    },
+    "column=1,facing=north,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_4",
+      "y": 0
+    },
+    "column=1,facing=east,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_4",
+      "y": 90
+    },
+    "column=1,facing=south,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_4",
+      "y": 180
+    },
+    "column=1,facing=west,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_4",
+      "y": 270
+    },
+    "column=1,facing=north,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_4",
+      "y": 0
+    },
+    "column=1,facing=east,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_4",
+      "y": 90
+    },
+    "column=1,facing=south,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_4",
+      "y": 180
+    },
+    "column=1,facing=west,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_4",
+      "y": 270
+    },
+    "column=2,facing=north,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_4",
+      "y": 0
+    },
+    "column=2,facing=east,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_4",
+      "y": 90
+    },
+    "column=2,facing=south,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_4",
+      "y": 180
+    },
+    "column=2,facing=west,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_4",
+      "y": 270
+    },
+    "column=2,facing=north,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_4",
+      "y": 0
+    },
+    "column=2,facing=east,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_4",
+      "y": 90
+    },
+    "column=2,facing=south,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_4",
+      "y": 180
+    },
+    "column=2,facing=west,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_4",
+      "y": 270
+    },
+    "column=2,facing=north,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_4",
+      "y": 0
+    },
+    "column=2,facing=east,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_4",
+      "y": 90
+    },
+    "column=2,facing=south,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_4",
+      "y": 180
+    },
+    "column=2,facing=west,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_4",
+      "y": 270
+    },
+    "column=3,facing=north,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_4",
+      "y": 0
+    },
+    "column=3,facing=east,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_4",
+      "y": 90
+    },
+    "column=3,facing=south,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_4",
+      "y": 180
+    },
+    "column=3,facing=west,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_4",
+      "y": 270
+    },
+    "column=3,facing=north,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_4",
+      "y": 0
+    },
+    "column=3,facing=east,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_4",
+      "y": 90
+    },
+    "column=3,facing=south,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_4",
+      "y": 180
+    },
+    "column=3,facing=west,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_4",
+      "y": 270
+    },
+    "column=3,facing=north,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_4",
+      "y": 0
+    },
+    "column=3,facing=east,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_4",
+      "y": 90
+    },
+    "column=3,facing=south,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_4",
+      "y": 180
+    },
+    "column=3,facing=west,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_4",
+      "y": 270
+    },
+    "column=4,facing=north,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=4,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=4,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=4,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_5",
+      "y": 0
+    },
+    "column=1,facing=east,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_5",
+      "y": 90
+    },
+    "column=1,facing=south,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_5",
+      "y": 180
+    },
+    "column=1,facing=west,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_5",
+      "y": 270
+    },
+    "column=1,facing=north,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_5",
+      "y": 0
+    },
+    "column=1,facing=east,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_5",
+      "y": 90
+    },
+    "column=1,facing=south,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_5",
+      "y": 180
+    },
+    "column=1,facing=west,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_5",
+      "y": 270
+    },
+    "column=1,facing=north,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_5",
+      "y": 0
+    },
+    "column=1,facing=east,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_5",
+      "y": 90
+    },
+    "column=1,facing=south,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_5",
+      "y": 180
+    },
+    "column=1,facing=west,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_5",
+      "y": 270
+    },
+    "column=2,facing=north,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_5",
+      "y": 0
+    },
+    "column=2,facing=east,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_5",
+      "y": 90
+    },
+    "column=2,facing=south,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_5",
+      "y": 180
+    },
+    "column=2,facing=west,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_5",
+      "y": 270
+    },
+    "column=2,facing=north,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_5",
+      "y": 0
+    },
+    "column=2,facing=east,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_5",
+      "y": 90
+    },
+    "column=2,facing=south,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_5",
+      "y": 180
+    },
+    "column=2,facing=west,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_5",
+      "y": 270
+    },
+    "column=2,facing=north,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_5",
+      "y": 0
+    },
+    "column=2,facing=east,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_5",
+      "y": 90
+    },
+    "column=2,facing=south,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_5",
+      "y": 180
+    },
+    "column=2,facing=west,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_5",
+      "y": 270
+    },
+    "column=3,facing=north,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_5",
+      "y": 0
+    },
+    "column=3,facing=east,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_5",
+      "y": 90
+    },
+    "column=3,facing=south,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_5",
+      "y": 180
+    },
+    "column=3,facing=west,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_5",
+      "y": 270
+    },
+    "column=3,facing=north,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_5",
+      "y": 0
+    },
+    "column=3,facing=east,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_5",
+      "y": 90
+    },
+    "column=3,facing=south,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_5",
+      "y": 180
+    },
+    "column=3,facing=west,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_5",
+      "y": 270
+    },
+    "column=3,facing=north,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_5",
+      "y": 0
+    },
+    "column=3,facing=east,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_5",
+      "y": 90
+    },
+    "column=3,facing=south,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_5",
+      "y": 180
+    },
+    "column=3,facing=west,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_5",
+      "y": 270
+    },
+    "column=4,facing=north,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=5,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=5,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=5,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_1",
+      "y": 0
+    },
+    "column=0,facing=east,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_1",
+      "y": 90
+    },
+    "column=0,facing=south,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_1",
+      "y": 180
+    },
+    "column=0,facing=west,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_1",
+      "y": 270
+    },
+    "column=0,facing=north,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_6",
+      "y": 0
+    },
+    "column=1,facing=east,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_6",
+      "y": 90
+    },
+    "column=1,facing=south,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_6",
+      "y": 180
+    },
+    "column=1,facing=west,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_6",
+      "y": 270
+    },
+    "column=1,facing=north,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_6",
+      "y": 0
+    },
+    "column=1,facing=east,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_6",
+      "y": 90
+    },
+    "column=1,facing=south,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_6",
+      "y": 180
+    },
+    "column=1,facing=west,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_6",
+      "y": 270
+    },
+    "column=1,facing=north,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_6",
+      "y": 0
+    },
+    "column=1,facing=east,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_6",
+      "y": 90
+    },
+    "column=1,facing=south,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_6",
+      "y": 180
+    },
+    "column=1,facing=west,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_6",
+      "y": 270
+    },
+    "column=2,facing=north,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_6",
+      "y": 0
+    },
+    "column=2,facing=east,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_6",
+      "y": 90
+    },
+    "column=2,facing=south,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_6",
+      "y": 180
+    },
+    "column=2,facing=west,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_6",
+      "y": 270
+    },
+    "column=2,facing=north,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_6",
+      "y": 0
+    },
+    "column=2,facing=east,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_6",
+      "y": 90
+    },
+    "column=2,facing=south,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_6",
+      "y": 180
+    },
+    "column=2,facing=west,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_6",
+      "y": 270
+    },
+    "column=2,facing=north,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_6",
+      "y": 0
+    },
+    "column=2,facing=east,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_6",
+      "y": 90
+    },
+    "column=2,facing=south,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_6",
+      "y": 180
+    },
+    "column=2,facing=west,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_6",
+      "y": 270
+    },
+    "column=3,facing=north,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_6",
+      "y": 0
+    },
+    "column=3,facing=east,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_6",
+      "y": 90
+    },
+    "column=3,facing=south,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_6",
+      "y": 180
+    },
+    "column=3,facing=west,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_6",
+      "y": 270
+    },
+    "column=3,facing=north,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_6",
+      "y": 0
+    },
+    "column=3,facing=east,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_6",
+      "y": 90
+    },
+    "column=3,facing=south,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_6",
+      "y": 180
+    },
+    "column=3,facing=west,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_6",
+      "y": 270
+    },
+    "column=3,facing=north,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_6",
+      "y": 0
+    },
+    "column=3,facing=east,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_6",
+      "y": 90
+    },
+    "column=3,facing=south,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_6",
+      "y": 180
+    },
+    "column=3,facing=west,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_6",
+      "y": 270
+    },
+    "column=4,facing=north,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=6,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_1",
+      "y": 0
+    },
+    "column=4,facing=east,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_1",
+      "y": 90
+    },
+    "column=4,facing=south,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_1",
+      "y": 180
+    },
+    "column=4,facing=west,phase=6,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_1",
+      "y": 270
+    },
+    "column=4,facing=north,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=6,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_5",
+      "y": 0
+    },
+    "column=1,facing=east,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_5",
+      "y": 90
+    },
+    "column=1,facing=south,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_5",
+      "y": 180
+    },
+    "column=1,facing=west,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_5",
+      "y": 270
+    },
+    "column=1,facing=north,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_5",
+      "y": 0
+    },
+    "column=1,facing=east,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_5",
+      "y": 90
+    },
+    "column=1,facing=south,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_5",
+      "y": 180
+    },
+    "column=1,facing=west,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_5",
+      "y": 270
+    },
+    "column=1,facing=north,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_5",
+      "y": 0
+    },
+    "column=1,facing=east,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_5",
+      "y": 90
+    },
+    "column=1,facing=south,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_5",
+      "y": 180
+    },
+    "column=1,facing=west,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_5",
+      "y": 270
+    },
+    "column=2,facing=north,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_5",
+      "y": 0
+    },
+    "column=2,facing=east,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_5",
+      "y": 90
+    },
+    "column=2,facing=south,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_5",
+      "y": 180
+    },
+    "column=2,facing=west,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_5",
+      "y": 270
+    },
+    "column=2,facing=north,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_5",
+      "y": 0
+    },
+    "column=2,facing=east,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_5",
+      "y": 90
+    },
+    "column=2,facing=south,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_5",
+      "y": 180
+    },
+    "column=2,facing=west,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_5",
+      "y": 270
+    },
+    "column=2,facing=north,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_5",
+      "y": 0
+    },
+    "column=2,facing=east,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_5",
+      "y": 90
+    },
+    "column=2,facing=south,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_5",
+      "y": 180
+    },
+    "column=2,facing=west,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_5",
+      "y": 270
+    },
+    "column=3,facing=north,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_5",
+      "y": 0
+    },
+    "column=3,facing=east,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_5",
+      "y": 90
+    },
+    "column=3,facing=south,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_5",
+      "y": 180
+    },
+    "column=3,facing=west,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_5",
+      "y": 270
+    },
+    "column=3,facing=north,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_5",
+      "y": 0
+    },
+    "column=3,facing=east,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_5",
+      "y": 90
+    },
+    "column=3,facing=south,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_5",
+      "y": 180
+    },
+    "column=3,facing=west,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_5",
+      "y": 270
+    },
+    "column=3,facing=north,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_5",
+      "y": 0
+    },
+    "column=3,facing=east,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_5",
+      "y": 90
+    },
+    "column=3,facing=south,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_5",
+      "y": 180
+    },
+    "column=3,facing=west,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_5",
+      "y": 270
+    },
+    "column=4,facing=north,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=7,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=7,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=7,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_4",
+      "y": 0
+    },
+    "column=1,facing=east,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_4",
+      "y": 90
+    },
+    "column=1,facing=south,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_4",
+      "y": 180
+    },
+    "column=1,facing=west,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_4",
+      "y": 270
+    },
+    "column=1,facing=north,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_4",
+      "y": 0
+    },
+    "column=1,facing=east,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_4",
+      "y": 90
+    },
+    "column=1,facing=south,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_4",
+      "y": 180
+    },
+    "column=1,facing=west,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_4",
+      "y": 270
+    },
+    "column=1,facing=north,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_4",
+      "y": 0
+    },
+    "column=1,facing=east,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_4",
+      "y": 90
+    },
+    "column=1,facing=south,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_4",
+      "y": 180
+    },
+    "column=1,facing=west,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_4",
+      "y": 270
+    },
+    "column=2,facing=north,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_4",
+      "y": 0
+    },
+    "column=2,facing=east,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_4",
+      "y": 90
+    },
+    "column=2,facing=south,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_4",
+      "y": 180
+    },
+    "column=2,facing=west,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_0_4",
+      "y": 270
+    },
+    "column=2,facing=north,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_4",
+      "y": 0
+    },
+    "column=2,facing=east,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_4",
+      "y": 90
+    },
+    "column=2,facing=south,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_4",
+      "y": 180
+    },
+    "column=2,facing=west,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_1_4",
+      "y": 270
+    },
+    "column=2,facing=north,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_4",
+      "y": 0
+    },
+    "column=2,facing=east,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_4",
+      "y": 90
+    },
+    "column=2,facing=south,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_4",
+      "y": 180
+    },
+    "column=2,facing=west,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_2_2_4",
+      "y": 270
+    },
+    "column=3,facing=north,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_4",
+      "y": 0
+    },
+    "column=3,facing=east,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_4",
+      "y": 90
+    },
+    "column=3,facing=south,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_4",
+      "y": 180
+    },
+    "column=3,facing=west,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_4",
+      "y": 270
+    },
+    "column=3,facing=north,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_4",
+      "y": 0
+    },
+    "column=3,facing=east,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_4",
+      "y": 90
+    },
+    "column=3,facing=south,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_4",
+      "y": 180
+    },
+    "column=3,facing=west,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_4",
+      "y": 270
+    },
+    "column=3,facing=north,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_4",
+      "y": 0
+    },
+    "column=3,facing=east,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_4",
+      "y": 90
+    },
+    "column=3,facing=south,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_4",
+      "y": 180
+    },
+    "column=3,facing=west,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_4",
+      "y": 270
+    },
+    "column=4,facing=north,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=8,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=8,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=8,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_3",
+      "y": 0
+    },
+    "column=1,facing=east,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_3",
+      "y": 90
+    },
+    "column=1,facing=south,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_3",
+      "y": 180
+    },
+    "column=1,facing=west,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_3",
+      "y": 270
+    },
+    "column=1,facing=north,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_3",
+      "y": 0
+    },
+    "column=1,facing=east,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_3",
+      "y": 90
+    },
+    "column=1,facing=south,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_3",
+      "y": 180
+    },
+    "column=1,facing=west,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_3",
+      "y": 270
+    },
+    "column=1,facing=north,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_3",
+      "y": 0
+    },
+    "column=1,facing=east,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_3",
+      "y": 90
+    },
+    "column=1,facing=south,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_3",
+      "y": 180
+    },
+    "column=1,facing=west,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_3",
+      "y": 270
+    },
+    "column=2,facing=north,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 0
+    },
+    "column=2,facing=east,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 0
+    },
+    "column=2,facing=east,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 90
+    },
+    "column=2,facing=south,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 180
+    },
+    "column=2,facing=west,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 270
+    },
+    "column=2,facing=north,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 0
+    },
+    "column=2,facing=east,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 90
+    },
+    "column=2,facing=south,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 180
+    },
+    "column=2,facing=west,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 270
+    },
+    "column=3,facing=north,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_3",
+      "y": 0
+    },
+    "column=3,facing=east,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_3",
+      "y": 90
+    },
+    "column=3,facing=south,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_3",
+      "y": 180
+    },
+    "column=3,facing=west,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_3",
+      "y": 270
+    },
+    "column=3,facing=north,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_3",
+      "y": 0
+    },
+    "column=3,facing=east,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_3",
+      "y": 90
+    },
+    "column=3,facing=south,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_3",
+      "y": 180
+    },
+    "column=3,facing=west,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_3",
+      "y": 270
+    },
+    "column=3,facing=north,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_3",
+      "y": 0
+    },
+    "column=3,facing=east,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_3",
+      "y": 90
+    },
+    "column=3,facing=south,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_3",
+      "y": 180
+    },
+    "column=3,facing=west,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_3",
+      "y": 270
+    },
+    "column=4,facing=north,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=9,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=9,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=9,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_2",
+      "y": 0
+    },
+    "column=1,facing=east,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_2",
+      "y": 90
+    },
+    "column=1,facing=south,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_2",
+      "y": 180
+    },
+    "column=1,facing=west,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_2",
+      "y": 0
+    },
+    "column=1,facing=east,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_2",
+      "y": 90
+    },
+    "column=1,facing=south,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_2",
+      "y": 180
+    },
+    "column=1,facing=west,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_2",
+      "y": 0
+    },
+    "column=1,facing=east,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_2",
+      "y": 90
+    },
+    "column=1,facing=south,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_2",
+      "y": 180
+    },
+    "column=1,facing=west,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_2",
+      "y": 270
+    },
+    "column=2,facing=north,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 0
+    },
+    "column=2,facing=east,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 0
+    },
+    "column=2,facing=east,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 90
+    },
+    "column=2,facing=south,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 180
+    },
+    "column=2,facing=west,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 270
+    },
+    "column=2,facing=north,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 0
+    },
+    "column=2,facing=east,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 90
+    },
+    "column=2,facing=south,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 180
+    },
+    "column=2,facing=west,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 270
+    },
+    "column=3,facing=north,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_2",
+      "y": 0
+    },
+    "column=3,facing=east,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_2",
+      "y": 90
+    },
+    "column=3,facing=south,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_2",
+      "y": 180
+    },
+    "column=3,facing=west,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_2",
+      "y": 270
+    },
+    "column=3,facing=north,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_2",
+      "y": 0
+    },
+    "column=3,facing=east,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_2",
+      "y": 90
+    },
+    "column=3,facing=south,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_2",
+      "y": 180
+    },
+    "column=3,facing=west,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_2",
+      "y": 270
+    },
+    "column=3,facing=north,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_2",
+      "y": 0
+    },
+    "column=3,facing=east,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_2",
+      "y": 90
+    },
+    "column=3,facing=south,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_2",
+      "y": 180
+    },
+    "column=3,facing=west,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=10,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=10,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=10,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=0,facing=east,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=0,facing=south,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=0,facing=west,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=0,facing=north,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=0,facing=north,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=0,facing=east,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=0,facing=south,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=0,facing=west,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    },
+    "column=1,facing=north,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_1",
+      "y": 0
+    },
+    "column=1,facing=east,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_1",
+      "y": 90
+    },
+    "column=1,facing=south,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_1",
+      "y": 180
+    },
+    "column=1,facing=west,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_0_1",
+      "y": 270
+    },
+    "column=1,facing=north,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_1",
+      "y": 0
+    },
+    "column=1,facing=east,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_1",
+      "y": 90
+    },
+    "column=1,facing=south,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_1",
+      "y": 180
+    },
+    "column=1,facing=west,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_1_1",
+      "y": 270
+    },
+    "column=1,facing=north,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_1",
+      "y": 0
+    },
+    "column=1,facing=east,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_1",
+      "y": 90
+    },
+    "column=1,facing=south,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_1",
+      "y": 180
+    },
+    "column=1,facing=west,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_1_2_1",
+      "y": 270
+    },
+    "column=2,facing=north,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 0
+    },
+    "column=2,facing=east,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 0
+    },
+    "column=2,facing=east,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 90
+    },
+    "column=2,facing=south,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 180
+    },
+    "column=2,facing=west,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_libre",
+      "y": 270
+    },
+    "column=2,facing=north,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 0
+    },
+    "column=2,facing=east,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 90
+    },
+    "column=2,facing=south,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 180
+    },
+    "column=2,facing=west,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_libre_2_2",
+      "y": 270
+    },
+    "column=3,facing=north,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_1",
+      "y": 0
+    },
+    "column=3,facing=east,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_1",
+      "y": 90
+    },
+    "column=3,facing=south,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_1",
+      "y": 180
+    },
+    "column=3,facing=west,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_0_1",
+      "y": 270
+    },
+    "column=3,facing=north,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_1",
+      "y": 0
+    },
+    "column=3,facing=east,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_1",
+      "y": 90
+    },
+    "column=3,facing=south,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_1",
+      "y": 180
+    },
+    "column=3,facing=west,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_1_1",
+      "y": 270
+    },
+    "column=3,facing=north,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_1",
+      "y": 0
+    },
+    "column=3,facing=east,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_1",
+      "y": 90
+    },
+    "column=3,facing=south,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_1",
+      "y": 180
+    },
+    "column=3,facing=west,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_hoja_3_2_1",
+      "y": 270
+    },
+    "column=4,facing=north,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 0
+    },
+    "column=4,facing=east,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 90
+    },
+    "column=4,facing=south,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 180
+    },
+    "column=4,facing=west,phase=11,row=0": {
+      "model": "mekorbital:block/compuerta_iss_marco_0",
+      "y": 270
+    },
+    "column=4,facing=north,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=11,row=1": {
+      "model": "mekorbital:block/compuerta_iss_marco_1_2",
+      "y": 270
+    },
+    "column=4,facing=north,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 0
+    },
+    "column=4,facing=east,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 90
+    },
+    "column=4,facing=south,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 180
+    },
+    "column=4,facing=west,phase=11,row=2": {
+      "model": "mekorbital:block/compuerta_iss_marco_2",
+      "y": 270
+    }
+  }
+}

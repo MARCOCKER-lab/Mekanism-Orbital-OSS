@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LCT",
+    "AOT",
+    " CT"
+  ],
+  "key": {
+    "L": {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    "C": {
+      "type": "forge:nbt",
+      "item": "minecraft:light_blue_dye"
+    },
+    "T": {
+      "type": "forge:nbt",
+      "item": "mekorbital:tejido"
+    },
+    "A": {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    },
+    "O": {
+      "type": "forge:nbt",
+      "item": "minecraft:gold_nugget"
+    }
+  },
+  "result": {
+    "item": "mekorbital:bandera",
+    "count": 1
+  }
+}

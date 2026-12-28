@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_atomic"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:advanced_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:ingot_osmium"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:cabezal",
+    "count": 1
+  }
+}

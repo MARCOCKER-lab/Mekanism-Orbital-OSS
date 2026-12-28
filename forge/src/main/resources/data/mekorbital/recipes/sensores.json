@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sonda"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:receptor"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_thermodynamic_conductor"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:sensores",
+    "count": 1
+  }
+}

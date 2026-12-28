@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:revestimiento"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:basic_mechanical_pipe"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:puerto_fluido",
+    "count": 1
+  }
+}

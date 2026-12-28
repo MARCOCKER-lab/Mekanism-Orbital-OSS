@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:modulo"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:escritorio"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:plato"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:bateria"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:elite_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:elite_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:memoria"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:radio_lunar",
+    "count": 1
+  }
+}

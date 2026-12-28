@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/huella",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/huella",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/huella",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/huella",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:superficie",
+    "count": 1
+  }
+}

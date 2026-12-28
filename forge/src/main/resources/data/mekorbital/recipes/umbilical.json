@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:brazo_torre"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:arnes"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto_fluido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:puerto_gas"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:umbilical",
+    "count": 1
+  }
+}

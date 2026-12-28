@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:quartz"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:quartz"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:dust_refined_obsidian"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:preforma",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/orb_nodo_puerta",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/orb_nodo_puerta",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/orb_nodo_puerta",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/orb_nodo_puerta",
+      "y": 270
+    }
+  }
+}

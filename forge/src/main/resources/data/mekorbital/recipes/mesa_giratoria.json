@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:cuna"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:actuador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:estructura"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:estructura"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:estructura"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:estructura"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:mesa_giratoria",
+    "count": 1
+  }
+}

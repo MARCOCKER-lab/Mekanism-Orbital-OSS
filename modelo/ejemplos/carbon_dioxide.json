@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:oxidizing",
+  "input": {
+    "ingredient": {
+      "item": "mekanism:enriched_carbon"
+    }
+  },
+  "output": {
+    "amount": 1000,
+    "gas": "mekorbital:carbon_dioxide"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "mekmm:rolling_mill",
+  "input": {
+    "ingredient": {
+      "tag": "forge:ingots/steel"
+    },
+    "amount": 2
+  },
+  "output": {
+    "item": "mekorbital:chapa",
+    "count": 1
+  }
+}

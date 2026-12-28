@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:tejido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:separador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:separador"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:escudo",
+    "count": 1
+  }
+}

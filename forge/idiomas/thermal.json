@@ -1,0 +1,198 @@
+{
+  "mekorbital.thermal.ping": [
+    "Eco térmico · entrada en X %s, Y %s, Z %s",
+    "Thermal echo · entrance at X %s, Y %s, Z %s"
+  ],
+  "mekorbital.thermal.solid": [
+    "El rover detectó roca maciza. Probá otro sector.",
+    "Solid rock detected. Try another sector."
+  ],
+  "mekorbital.thermal.pixel": [
+    "Celda de 24 × 24 m",
+    "24 × 24 m cell"
+  ],
+  "mekorbital.thermal.empty": [
+    "Sin barrido",
+    "No scan yet"
+  ],
+  "mekorbital.thermal.scale": [
+    "De −150 a +105 °C. El norte apunta hacia −Z.",
+    "−150 to +105 °C. North points towards −Z."
+  ],
+  "mekorbital.thermal.scale2": [
+    "De 255 a 0 °C de variación. El lado claro indica temperatura estable.",
+    "Temperature change from 255 to 0 °C. Pale areas stay warmer at night."
+  ],
+  "mekorbital.thermal.sector0": [
+    "Centro",
+    "Center"
+  ],
+  "mekorbital.thermal.sector1": [
+    "Este",
+    "East"
+  ],
+  "mekorbital.thermal.sector2": [
+    "Sur",
+    "South"
+  ],
+  "mekorbital.thermal.sector3": [
+    "Oeste",
+    "West"
+  ],
+  "mekorbital.thermal.sector4": [
+    "Norte",
+    "North"
+  ],
+  "mekorbital.thermal.sun": [
+    "De día",
+    "Daylight"
+  ],
+  "mekorbital.thermal.shade": [
+    "De noche",
+    "Night"
+  ],
+  "mekorbital.thermal.scan": [
+    "Relevar · 4 kFE",
+    "Scan · 4 kFE"
+  ],
+  "mekorbital.thermal.cost0": [
+    "Registrá la temperatura actual del sector. Se guardan la última toma diurna y la nocturna.",
+    "Record current sector temperatures. The last day and night scans are saved."
+  ],
+  "mekorbital.thermal.cost1": [
+    "Desde la ISS, instalá una cámara térmica en el astillero. En la Luna podés relevar sin satélite.",
+    "Fit a thermal camera in the ISS shipyard. Local Moon scans need no satellite."
+  ],
+  "mekorbital.thermal.cost2": [
+    "Falta enlace para captar la imagen remota.",
+    "A link is required for remote scans."
+  ],
+  "mekorbital.thermal.cost3": [
+    "Se necesitan 4.000 FE en la red de la base, la ISS o el equipo local en la Tierra.",
+    "Requires 4,000 FE from your base, ISS grid or local device on Earth."
+  ],
+  "mekorbital.thermal.view0": [
+    "Día",
+    "Day"
+  ],
+  "mekorbital.thermal.view1": [
+    "Noche",
+    "Night"
+  ],
+  "mekorbital.thermal.view2": [
+    "Contraste",
+    "Compare"
+  ],
+  "mekorbital.thermal.switch": [
+    "Relevá el mismo sector de día y de noche para comparar.",
+    "Scan the sector by day and at night to compare."
+  ],
+  "mekorbital.thermal.find": [
+    "Localizá un tubo de lava",
+    "Find a lava tube"
+  ],
+  "mekorbital.thermal.stage0": [
+    "Empezá con un barrido.",
+    "Start with a scan."
+  ],
+  "mekorbital.thermal.stage1": [
+    "Volvé a medir de noche.",
+    "Scan again at night."
+  ],
+  "mekorbital.thermal.stage2": [
+    "Probá en otro sector.",
+    "Try a different sector."
+  ],
+  "mekorbital.thermal.stage3": [
+    "Buscá otra zona templada.",
+    "Try a different sector."
+  ],
+  "mekorbital.thermal.need1": [
+    "Falta cámara en órbita.",
+    "Orbital camera required."
+  ],
+  "mekorbital.thermal.need2": [
+    "Esperá la señal de radio.",
+    "Wait for a radio link."
+  ],
+  "mekorbital.thermal.need3": [
+    "Cargá la red de energía.",
+    "Charge the power grid."
+  ],
+  "mekorbital.thermal.guide1": [
+    "Tu rover confirma ecos",
+    "Rovers verify echoes"
+  ],
+  "mekorbital.thermal.guide2": [
+    "a menos de 25 m del acceso.",
+    "within 25 m of the entrance."
+  ],
+  "mekorbital.thermal.target0": [
+    "Indicio térmico",
+    "Thermal echo"
+  ],
+  "mekorbital.thermal.target1": [
+    "Entrada confirmada",
+    "Entrance verified"
+  ],
+  "mekorbital.thermal.target2": [
+    "Roca maciza",
+    "Solid rock"
+  ],
+  "mekorbital.thermal.equipment": [
+    "Cámara %s  Lente %s  RF %s",
+    "Camera %s  Lens %s  RF %s"
+  ],
+  "mekorbital.thermal.tighten": [
+    "Compará día y noche. Volvé a medir con cámara o lente calibrada. La radio mejora la precisión mientras dure la observación.",
+    "Compare both scans. Scan again with a camera or calibrated lens. Radio sharpens location while the observation is active."
+  ],
+  "mekorbital.thermal.manual": [
+    "Acercate con un vehículo.",
+    "Drive a vehicle closer."
+  ],
+  "mekorbital.thermal.area": [
+    "Cambiar sector",
+    "Next sector"
+  ],
+  "mekorbital.thermal.areas": [
+    "Centro, este, sur, oeste y norte. Cada sector conserva sus registros.",
+    "Center, east, south, west, north. All sectors keep their scans."
+  ],
+  "mekorbital.thermal.target": [
+    "Otro eco",
+    "Next echo"
+  ],
+  "mekorbital.thermal.targets": [
+    "Elegí otro indicio térmico en este sector.",
+    "Select another thermal signal in this area."
+  ],
+  "mekorbital.thermal.norover": [
+    "Enviá un RV-01 con el Falcon 9 o conducí el R-01 en la Luna.",
+    "Send an RV-01 on Falcon 9 or drive the R-01 on the Moon."
+  ],
+  "mekorbital.thermal.stop": [
+    "Parar RV-01",
+    "Stop RV-01"
+  ],
+  "mekorbital.thermal.send": [
+    "Enviar RV-01",
+    "Send RV-01"
+  ],
+  "mekorbital.thermal.stopTip": [
+    "Frená el vehículo en su posición actual.",
+    "Stop at the rover's current position."
+  ],
+  "mekorbital.thermal.busy": [
+    "El RV-01 ya está en ruta.",
+    "RV-01 is already en route."
+  ],
+  "mekorbital.thermal.noPoint": [
+    "Elegí un indicio sin confirmar.",
+    "Select an unverified signal."
+  ],
+  "mekorbital.thermal.route": [
+    "El RV-01 consume 20 FE por paso. Un eco amplio puede quedar fuera de alcance. Confirmá la entrada a 25 m.",
+    "RV-01 costs 20 FE per step. A broad echo can fall out of range. Verify within 25 m of the opening."
+  ]
+}

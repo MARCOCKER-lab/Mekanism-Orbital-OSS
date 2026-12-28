@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:base",
+  "display": {
+    "icon": {
+      "item": "mekorbital:huerta"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.aire"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.aire.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

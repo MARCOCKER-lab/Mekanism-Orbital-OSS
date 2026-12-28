@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:tejido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:tejido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:tejido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:tejido"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_wool"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_wool"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:larguero"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ventilador"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:litera",
+    "count": 1
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:viga"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ala"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ala"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ala"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ala"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:radiador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:radiador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:banco_12"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:iss_energia",
+    "count": 1
+  }
+}

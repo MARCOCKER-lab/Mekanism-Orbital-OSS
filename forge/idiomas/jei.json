@@ -1,0 +1,23 @@
+{
+  "mekorbital.jei.frame": ["Banco con bastidor", "Framed workbench"],
+  "mekorbital.jei.assembly": ["Montaje orbital", "Launch assembly"],
+  "mekorbital.jei.frame_setup": ["Armá el bastidor con siete soportes y una cuna. El banco conserva la estructura para los siguientes lotes.", "Build a frame with seven supports and one cradle. The workbench keeps the frame for subsequent batches."],
+  "mekorbital.jei.cost": ["%s · %s FE/t", "%s · %s FE/t"],
+  "mekorbital.jei.install": ["Controlador → Obra", "Controller → Build"],
+  "mekorbital.jei.pesada": ["Starship + Super Heavy", "Starship + Super Heavy"],
+  "mekorbital.jei.reposicion_a": ["Nuevo Super Heavy", "New Super Heavy"],
+  "mekorbital.jei.reposicion_b": ["Nueva Starship", "New Starship"],
+  "mekorbital.jei.reapilar": ["Reapilar · servicio básico", "Restack · basic service"],
+  "mekorbital.jei.overhaul": ["Reapilar · reparación mayor", "Restack · overhaul"],
+  "mekorbital.jei.falcon_carga": ["Falcon 9 · carga", "Falcon 9 · cargo"],
+  "mekorbital.jei.falcon_dragon": ["Falcon 9 + Dragon", "Falcon 9 + Dragon"],
+  "mekorbital.jei.estreno_dragon": ["Integrar Dragon", "Fit new Dragon"],
+  "mekorbital.jei.revuelo_dragon": ["Reutilizar Dragon", "Reuse Dragon"],
+  "mekorbital.jei.revuelo_carga": ["Revuelo de carga", "Cargo reflight"],
+  "mekorbital.jei.torre_mk2": ["Mejorar torre a Mk2", "Upgrade tower to Mk2"],
+  "mekorbital.jei.kit_retorno": ["Instalar kit de retorno", "Fit return kit"],
+  "mekorbital.jei.spares": ["El controlador indica los repuestos adicionales según los vuelos acumulados de tu propulsor.", "Check the controller for additional spare parts based on your booster's flight count."],
+  "mekorbital.jei.oxygen": ["Para respirar, usá oxígeno gaseoso y un tubo presurizado. Para los motores, licualo en el condensador rotativo y enviá el oxígeno líquido por una tubería mecánica.", "For breathing, supply oxygen gas through a pressurized tube. For engines, liquefy it in a Rotary Condensentrator and send liquid oxygen through a mechanical pipe."],
+  "mekorbital.jei.methane": ["El reactor entrega metano gaseoso y agua. En el condensador rotativo, convertí el gas en metano líquido para el controlador.", "The reactor outputs methane gas and water. Use a Rotary Condensentrator to make liquid methane for the controller."],
+  "mekorbital.jei.baseline": ["Valores base por lote. Las mejoras de Mekanism cambian el tiempo y el consumo.", "Base values per batch. Mekanism upgrades change processing time and energy use."]
+}

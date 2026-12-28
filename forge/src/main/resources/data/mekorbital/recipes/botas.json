@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:sello"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_wool"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_wool"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:botas",
+    "count": 1
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "parent": "mekorbital:block/terminal_lunar",
+  "display": {
+    "gui": {
+      "rotation": [
+        24,
+        24,
+        0
+      ],
+      "translation": [
+        0,
+        -1.8,
+        0
+      ],
+      "scale": [
+        0.43,
+        0.43,
+        0.43
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.23650000000000002,
+        0.23650000000000002,
+        0.23650000000000002
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        -1.8,
+        0
+      ],
+      "scale": [
+        0.43,
+        0.43,
+        0.43
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        10,
+        40,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.301,
+        0.301,
+        0.301
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        10,
+        40,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.301,
+        0.301,
+        0.301
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        65,
+        40,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        0
+      ],
+      "scale": [
+        0.23650000000000002,
+        0.23650000000000002,
+        0.23650000000000002
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        65,
+        40,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        0
+      ],
+      "scale": [
+        0.23650000000000002,
+        0.23650000000000002,
+        0.23650000000000002
+      ]
+    }
+  }
+}

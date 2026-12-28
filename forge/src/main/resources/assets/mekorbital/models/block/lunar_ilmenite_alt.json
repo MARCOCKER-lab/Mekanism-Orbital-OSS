@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "mekorbital:block/lunar_ilmenite_alt",
+    "up": "mekorbital:block/lunar_ilmenite_alt",
+    "down": "mekorbital:block/lunar_ilmenite",
+    "north": "mekorbital:block/lunar_ilmenite_alt",
+    "south": "mekorbital:block/lunar_ilmenite_alt",
+    "east": "mekorbital:block/lunar_ilmenite",
+    "west": "mekorbital:block/lunar_ilmenite"
+  }
+}

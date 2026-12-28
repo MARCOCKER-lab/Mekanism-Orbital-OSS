@@ -1,0 +1,110 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "mekorbital:block/iss_radiador",
+    "iss_canto": "mekorbital:block/iss_canto",
+    "iss_radiador": "mekorbital:block/iss_radiador",
+    "iss_intercambiador": "mekorbital:block/iss_intercambiador"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        7,
+        0
+      ],
+      "to": [
+        16,
+        9,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#iss_canto",
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "forge_data": {
+            "block_light": 10,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        },
+        "south": {
+          "texture": "#iss_canto",
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "forge_data": {
+            "block_light": 10,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        },
+        "east": {
+          "texture": "#iss_canto",
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "forge_data": {
+            "block_light": 10,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        },
+        "west": {
+          "texture": "#iss_canto",
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "forge_data": {
+            "block_light": 10,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        },
+        "up": {
+          "texture": "#iss_radiador",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "forge_data": {
+            "block_light": 14,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        },
+        "down": {
+          "texture": "#iss_intercambiador",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "forge_data": {
+            "block_light": 11,
+            "sky_light": 15,
+            "ambient_occlusion": false
+          }
+        }
+      },
+      "shade": false
+    }
+  ]
+}

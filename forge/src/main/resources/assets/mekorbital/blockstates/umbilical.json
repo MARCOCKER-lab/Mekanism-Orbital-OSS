@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/umbilical",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/umbilical",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/umbilical",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/umbilical",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/manta_blanca",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/manta_blanca",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/manta_blanca",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/manta_blanca",
+      "y": 270
+    }
+  }
+}

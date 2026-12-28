@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": {
+      "item": "mekorbital:chapa"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.costura"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.costura.desc"
+    },
+    "frame": "task",
+    "background": "mekorbital:textures/block/suelo.png"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

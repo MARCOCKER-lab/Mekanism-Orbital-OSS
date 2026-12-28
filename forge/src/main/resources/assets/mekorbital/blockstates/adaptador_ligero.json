@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/adaptador_ligero",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/adaptador_ligero",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/adaptador_ligero",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/adaptador_ligero",
+      "y": 270
+    }
+  }
+}

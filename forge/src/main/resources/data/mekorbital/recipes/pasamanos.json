@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AIA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:nbt",
+      "item": "mekanism:ingot_steel"
+    },
+    "I": {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_infused"
+    }
+  },
+  "result": {
+    "item": "mekorbital:pasamanos",
+    "count": 4
+  }
+}

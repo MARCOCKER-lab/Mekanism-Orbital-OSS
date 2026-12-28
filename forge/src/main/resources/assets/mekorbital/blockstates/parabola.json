@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/parabola",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mekorbital:block/parabola",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "mekorbital:block/parabola",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "mekorbital:block/parabola",
+      "y": 90
+    }
+  }
+}

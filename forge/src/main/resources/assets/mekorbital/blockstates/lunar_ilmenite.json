@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "mekorbital:block/lunar_ilmenite",
+        "y": 0
+      },
+      {
+        "model": "mekorbital:block/lunar_ilmenite",
+        "y": 90
+      },
+      {
+        "model": "mekorbital:block/lunar_ilmenite",
+        "y": 180
+      },
+      {
+        "model": "mekorbital:block/lunar_ilmenite",
+        "y": 270
+      },
+      {
+        "model": "mekorbital:block/lunar_ilmenite_alt",
+        "y": 0
+      },
+      {
+        "model": "mekorbital:block/lunar_ilmenite_alt",
+        "y": 90
+      },
+      {
+        "model": "mekorbital:block/lunar_ilmenite_alt",
+        "y": 180
+      },
+      {
+        "model": "mekorbital:block/lunar_ilmenite_alt",
+        "y": 270
+      }
+    ]
+  }
+}

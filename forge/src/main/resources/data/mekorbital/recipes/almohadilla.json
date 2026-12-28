@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:manta"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:manta"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:alloy_reinforced"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:almohadilla",
+    "count": 1
+  }
+}

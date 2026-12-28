@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:modulo"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:litera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ventilador"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:armario"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:armario"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ventana"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:habitat_lunar",
+    "count": 1
+  }
+}

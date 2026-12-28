@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:celda"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:celda"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:celda"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:celda"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:celda"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:bateria",
+    "count": 1
+  }
+}

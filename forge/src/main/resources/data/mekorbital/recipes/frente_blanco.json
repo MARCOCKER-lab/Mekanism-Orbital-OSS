@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:hdpe_sheet"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:chapa"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:white_dye"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:frente_blanco",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/baliza",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/baliza",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/baliza",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/baliza",
+      "y": 270
+    }
+  }
+}

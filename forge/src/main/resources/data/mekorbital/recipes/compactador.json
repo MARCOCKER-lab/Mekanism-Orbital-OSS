@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:steel_casing"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:piston"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:piston"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:advanced_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:ligera"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:compactador",
+    "count": 1
+  }
+}

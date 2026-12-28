@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekorbital:block/cabezal",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mekorbital:block/cabezal",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekorbital:block/cabezal",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekorbital:block/cabezal",
+      "y": 270
+    }
+  }
+}

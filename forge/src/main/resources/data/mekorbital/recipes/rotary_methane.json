@@ -1,0 +1,19 @@
+{
+  "type": "mekanism:rotary",
+  "gasInput": {
+    "gas": "mekorbital:methane",
+    "amount": 1
+  },
+  "fluidOutput": {
+    "fluid": "mekorbital:methane",
+    "amount": 1
+  },
+  "fluidInput": {
+    "fluid": "mekorbital:methane",
+    "amount": 1
+  },
+  "gasOutput": {
+    "gas": "mekorbital:methane",
+    "amount": 1
+  }
+}

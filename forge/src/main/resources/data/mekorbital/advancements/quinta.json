@@ -1,0 +1,20 @@
+{
+  "parent": "mekorbital:reuso",
+  "display": {
+    "icon": {
+      "item": "mekorbital:orejetas"
+    },
+    "title": {
+      "translate": "advancement.mekorbital.quinta"
+    },
+    "description": {
+      "translate": "advancement.mekorbital.quinta.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "real": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

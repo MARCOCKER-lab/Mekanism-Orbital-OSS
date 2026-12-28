@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:tractor"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:brazo"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:cabezal"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:cabezal"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "mekorbital:estante"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:excavadora",
+    "count": 1
+  }
+}

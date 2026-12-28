@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "mekanism:elite_control_circuit"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:quartz"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:quartz"
+    }
+  ],
+  "result": {
+    "item": "mekorbital:memoria",
+    "count": 1
+  }
+}
